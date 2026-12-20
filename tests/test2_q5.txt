@@ -1,0 +1,137 @@
+=========== Round Robin Racing Game ===========
+Finish line    : 100 units
+Time quantum   : 5 steps (1 step = 100 ms)
+Number of cars : 3
+Bonus          : OFF
+
+  ID   Car      Speed   Position
+  0    Red      5       0
+  1    Blue     3       0
+  2    Green    4       0
+===============================================
+
+================== Cycle 1 ==================
+Scheduler: turn of Red (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |============R                                     |  25  WAITING
+   Blue     |B                                                 |   0  WAITING
+   Green    |G                                                 |   0  WAITING
+
+Scheduler: turn of Blue (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |============R                                     |  25  WAITING
+   Blue     |=======B                                          |  15  WAITING
+   Green    |G                                                 |   0  WAITING
+
+Scheduler: turn of Green (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |============R                                     |  25  WAITING
+   Blue     |=======B                                          |  15  WAITING
+   Green    |==========G                                       |  20  WAITING
+
+================== Cycle 2 ==================
+Scheduler: turn of Red (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |=========================R                        |  50  WAITING
+   Blue     |=======B                                          |  15  WAITING
+   Green    |==========G                                       |  20  WAITING
+
+Scheduler: turn of Blue (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |=========================R                        |  50  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |==========G                                       |  20  WAITING
+
+Scheduler: turn of Green (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |=========================R                        |  50  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |====================G                             |  40  WAITING
+
+================== Cycle 3 ==================
+Scheduler: turn of Red (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |=====================================R            |  75  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |====================G                             |  40  WAITING
+
+Scheduler: turn of Blue (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |=====================================R            |  75  WAITING
+   Blue     |======================B                           |  45  WAITING
+   Green    |====================G                             |  40  WAITING
+
+Scheduler: turn of Green (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |=====================================R            |  75  WAITING
+   Blue     |======================B                           |  45  WAITING
+   Green    |==============================G                   |  60  WAITING
+
+================== Cycle 4 ==================
+Scheduler: turn of Red (quantum = 5 steps)
+
+   *** Red is the WINNER! ***
+
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |======================B                           |  45  WAITING
+   Green    |==============================G                   |  60  WAITING
+
+Scheduler: turn of Blue (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==============================B                   |  60  WAITING
+   Green    |==============================G                   |  60  WAITING
+
+Scheduler: turn of Green (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==============================B                   |  60  WAITING
+   Green    |========================================G         |  80  WAITING
+
+================== Cycle 5 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=====================================B            |  75  WAITING
+   Green    |========================================G         |  80  WAITING
+
+Scheduler: turn of Green (quantum = 5 steps)
+   Green finished in place 2
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=====================================B            |  75  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+================== Cycle 6 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 5 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=============================================B    |  90  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+================== Cycle 7 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 5 steps)
+   Blue finished in place 3
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B| 100  FINISHED
+   Green    |=================================================G| 100  FINISHED
+
+All cars finished. Race over after 7 cycles
+Red thread joined
+Blue thread joined
+Green thread joined
+
+================ Final Results ================
+  Place   Car      Position   Turns
+  1       Red      100        4
+  2       Green    100        5
+  3       Blue     100        7
+===============================================
+Moves outside the car's own turn: 0
+All threads joined and everything is cleaned up

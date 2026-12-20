@@ -1,0 +1,560 @@
+=========== Round Robin Racing Game ===========
+Finish line    : 100 units
+Time quantum   : 1 steps (1 step = 100 ms)
+Number of cars : 3
+Bonus          : OFF
+
+  ID   Car      Speed   Position
+  0    Red      5       0
+  1    Blue     3       0
+  2    Green    4       0
+===============================================
+
+================== Cycle 1 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==R                                               |   5  WAITING
+   Blue     |B                                                 |   0  WAITING
+   Green    |G                                                 |   0  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==R                                               |   5  WAITING
+   Blue     |=B                                                |   3  WAITING
+   Green    |G                                                 |   0  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==R                                               |   5  WAITING
+   Blue     |=B                                                |   3  WAITING
+   Green    |==G                                               |   4  WAITING
+
+================== Cycle 2 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=====R                                            |  10  WAITING
+   Blue     |=B                                                |   3  WAITING
+   Green    |==G                                               |   4  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=====R                                            |  10  WAITING
+   Blue     |===B                                              |   6  WAITING
+   Green    |==G                                               |   4  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=====R                                            |  10  WAITING
+   Blue     |===B                                              |   6  WAITING
+   Green    |====G                                             |   8  WAITING
+
+================== Cycle 3 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=======R                                          |  15  WAITING
+   Blue     |===B                                              |   6  WAITING
+   Green    |====G                                             |   8  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=======R                                          |  15  WAITING
+   Blue     |====B                                             |   9  WAITING
+   Green    |====G                                             |   8  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=======R                                          |  15  WAITING
+   Blue     |====B                                             |   9  WAITING
+   Green    |======G                                           |  12  WAITING
+
+================== Cycle 4 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==========R                                       |  20  WAITING
+   Blue     |====B                                             |   9  WAITING
+   Green    |======G                                           |  12  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==========R                                       |  20  WAITING
+   Blue     |======B                                           |  12  WAITING
+   Green    |======G                                           |  12  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==========R                                       |  20  WAITING
+   Blue     |======B                                           |  12  WAITING
+   Green    |========G                                         |  16  WAITING
+
+================== Cycle 5 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |============R                                     |  25  WAITING
+   Blue     |======B                                           |  12  WAITING
+   Green    |========G                                         |  16  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |============R                                     |  25  WAITING
+   Blue     |=======B                                          |  15  WAITING
+   Green    |========G                                         |  16  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |============R                                     |  25  WAITING
+   Blue     |=======B                                          |  15  WAITING
+   Green    |==========G                                       |  20  WAITING
+
+================== Cycle 6 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===============R                                  |  30  WAITING
+   Blue     |=======B                                          |  15  WAITING
+   Green    |==========G                                       |  20  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===============R                                  |  30  WAITING
+   Blue     |=========B                                        |  18  WAITING
+   Green    |==========G                                       |  20  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===============R                                  |  30  WAITING
+   Blue     |=========B                                        |  18  WAITING
+   Green    |============G                                     |  24  WAITING
+
+================== Cycle 7 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================R                                |  35  WAITING
+   Blue     |=========B                                        |  18  WAITING
+   Green    |============G                                     |  24  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================R                                |  35  WAITING
+   Blue     |==========B                                       |  21  WAITING
+   Green    |============G                                     |  24  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================R                                |  35  WAITING
+   Blue     |==========B                                       |  21  WAITING
+   Green    |==============G                                   |  28  WAITING
+
+================== Cycle 8 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |====================R                             |  40  WAITING
+   Blue     |==========B                                       |  21  WAITING
+   Green    |==============G                                   |  28  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |====================R                             |  40  WAITING
+   Blue     |============B                                     |  24  WAITING
+   Green    |==============G                                   |  28  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |====================R                             |  40  WAITING
+   Blue     |============B                                     |  24  WAITING
+   Green    |================G                                 |  32  WAITING
+
+================== Cycle 9 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |======================R                           |  45  WAITING
+   Blue     |============B                                     |  24  WAITING
+   Green    |================G                                 |  32  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |======================R                           |  45  WAITING
+   Blue     |=============B                                    |  27  WAITING
+   Green    |================G                                 |  32  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |======================R                           |  45  WAITING
+   Blue     |=============B                                    |  27  WAITING
+   Green    |==================G                               |  36  WAITING
+
+================== Cycle 10 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=========================R                        |  50  WAITING
+   Blue     |=============B                                    |  27  WAITING
+   Green    |==================G                               |  36  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=========================R                        |  50  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |==================G                               |  36  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=========================R                        |  50  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |====================G                             |  40  WAITING
+
+================== Cycle 11 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===========================R                      |  55  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |====================G                             |  40  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===========================R                      |  55  WAITING
+   Blue     |================B                                 |  33  WAITING
+   Green    |====================G                             |  40  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===========================R                      |  55  WAITING
+   Blue     |================B                                 |  33  WAITING
+   Green    |======================G                           |  44  WAITING
+
+================== Cycle 12 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==============================R                   |  60  WAITING
+   Blue     |================B                                 |  33  WAITING
+   Green    |======================G                           |  44  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==============================R                   |  60  WAITING
+   Blue     |==================B                               |  36  WAITING
+   Green    |======================G                           |  44  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==============================R                   |  60  WAITING
+   Blue     |==================B                               |  36  WAITING
+   Green    |========================G                         |  48  WAITING
+
+================== Cycle 13 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |================================R                 |  65  WAITING
+   Blue     |==================B                               |  36  WAITING
+   Green    |========================G                         |  48  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |================================R                 |  65  WAITING
+   Blue     |===================B                              |  39  WAITING
+   Green    |========================G                         |  48  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |================================R                 |  65  WAITING
+   Blue     |===================B                              |  39  WAITING
+   Green    |==========================G                       |  52  WAITING
+
+================== Cycle 14 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===================================R              |  70  WAITING
+   Blue     |===================B                              |  39  WAITING
+   Green    |==========================G                       |  52  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===================================R              |  70  WAITING
+   Blue     |=====================B                            |  42  WAITING
+   Green    |==========================G                       |  52  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===================================R              |  70  WAITING
+   Blue     |=====================B                            |  42  WAITING
+   Green    |============================G                     |  56  WAITING
+
+================== Cycle 15 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=====================================R            |  75  WAITING
+   Blue     |=====================B                            |  42  WAITING
+   Green    |============================G                     |  56  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=====================================R            |  75  WAITING
+   Blue     |======================B                           |  45  WAITING
+   Green    |============================G                     |  56  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=====================================R            |  75  WAITING
+   Blue     |======================B                           |  45  WAITING
+   Green    |==============================G                   |  60  WAITING
+
+================== Cycle 16 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |========================================R         |  80  WAITING
+   Blue     |======================B                           |  45  WAITING
+   Green    |==============================G                   |  60  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |========================================R         |  80  WAITING
+   Blue     |========================B                         |  48  WAITING
+   Green    |==============================G                   |  60  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |========================================R         |  80  WAITING
+   Blue     |========================B                         |  48  WAITING
+   Green    |================================G                 |  64  WAITING
+
+================== Cycle 17 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==========================================R       |  85  WAITING
+   Blue     |========================B                         |  48  WAITING
+   Green    |================================G                 |  64  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==========================================R       |  85  WAITING
+   Blue     |=========================B                        |  51  WAITING
+   Green    |================================G                 |  64  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |==========================================R       |  85  WAITING
+   Blue     |=========================B                        |  51  WAITING
+   Green    |==================================G               |  68  WAITING
+
+================== Cycle 18 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=============================================R    |  90  WAITING
+   Blue     |=========================B                        |  51  WAITING
+   Green    |==================================G               |  68  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=============================================R    |  90  WAITING
+   Blue     |===========================B                      |  54  WAITING
+   Green    |==================================G               |  68  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=============================================R    |  90  WAITING
+   Blue     |===========================B                      |  54  WAITING
+   Green    |====================================G             |  72  WAITING
+
+================== Cycle 19 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===============================================R  |  95  WAITING
+   Blue     |===========================B                      |  54  WAITING
+   Green    |====================================G             |  72  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===============================================R  |  95  WAITING
+   Blue     |============================B                     |  57  WAITING
+   Green    |====================================G             |  72  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |===============================================R  |  95  WAITING
+   Blue     |============================B                     |  57  WAITING
+   Green    |======================================G           |  76  WAITING
+
+================== Cycle 20 ==================
+Scheduler: turn of Red (quantum = 1 steps)
+
+   *** Red is the WINNER! ***
+
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |============================B                     |  57  WAITING
+   Green    |======================================G           |  76  WAITING
+
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==============================B                   |  60  WAITING
+   Green    |======================================G           |  76  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==============================B                   |  60  WAITING
+   Green    |========================================G         |  80  WAITING
+
+================== Cycle 21 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |===============================B                  |  63  WAITING
+   Green    |========================================G         |  80  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |===============================B                  |  63  WAITING
+   Green    |==========================================G       |  84  WAITING
+
+================== Cycle 22 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================B                |  66  WAITING
+   Green    |==========================================G       |  84  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================B                |  66  WAITING
+   Green    |============================================G     |  88  WAITING
+
+================== Cycle 23 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==================================B               |  69  WAITING
+   Green    |============================================G     |  88  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==================================B               |  69  WAITING
+   Green    |==============================================G   |  92  WAITING
+
+================== Cycle 24 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |====================================B             |  72  WAITING
+   Green    |==============================================G   |  92  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |====================================B             |  72  WAITING
+   Green    |================================================G |  96  WAITING
+
+================== Cycle 25 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=====================================B            |  75  WAITING
+   Green    |================================================G |  96  WAITING
+
+Scheduler: turn of Green (quantum = 1 steps)
+   Green finished in place 2
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=====================================B            |  75  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+================== Cycle 26 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=======================================B          |  78  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+================== Cycle 27 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |========================================B         |  81  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+================== Cycle 28 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==========================================B       |  84  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+================== Cycle 29 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |===========================================B      |  87  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+================== Cycle 30 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=============================================B    |  90  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+================== Cycle 31 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==============================================B   |  93  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+================== Cycle 32 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |================================================B |  96  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+================== Cycle 33 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B|  99  WAITING
+   Green    |=================================================G| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+================== Cycle 34 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 1 steps)
+   Blue finished in place 3
+            |..................................................| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B| 100  FINISHED
+   Green    |=================================================G| 100  FINISHED
+
+All cars finished. Race over after 34 cycles
+Red thread joined
+Blue thread joined
+Green thread joined
+
+================ Final Results ================
+  Place   Car      Position   Turns
+  1       Red      100        20
+  2       Green    100        25
+  3       Blue     100        34
+===============================================
+Moves outside the car's own turn: 0
+All threads joined and everything is cleaned up
