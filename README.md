@@ -64,7 +64,6 @@ Run the program and enter the input:
 ```
 Enter time quantum (steps per turn, 1 to 10): 3
 Enter number of cars (3 to 6): 4
-Enable bonus? (1 = yes, 0 = no): 1
 ```
 
 Or give the input as arguments:
@@ -73,6 +72,9 @@ Or give the input as arguments:
 ./race <quantum> <cars> <bonus>
 ./race 3 4 1
 ```
+
+The bonus features are always on when you run `./race`. With arguments, the last
+number can be 0 to turn them off, the tests use this for the normal race.
 
 The quantum is measured in steps. In one step the car moves its speed one time
 and waits 100 ms. The finish line is 100 units and the speeds are Red 5,

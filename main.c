@@ -37,8 +37,7 @@ int main(int argc, char *argv[]) {
         scanf("%d", &quantum);
         printf("Enter number of cars (3 to 6): ");
         scanf("%d", &num_cars);
-        printf("Enable bonus? (1 = yes, 0 = no): ");
-        scanf("%d", &bonus);
+        bonus = 1;   // bonus features are always on here
         printf("\n");
     }
 
