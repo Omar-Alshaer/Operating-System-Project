@@ -19,9 +19,9 @@ void print_config() {
     printf("Time quantum   : %d steps (1 step = %d ms)\n", quantum, STEP_TIME / 1000);
     printf("Number of cars : %d\n", num_cars);
     if (bonus)
-        printf("Bonus          : ON\n");
+        printf("Weather and obstacles : ON\n");
     else
-        printf("Bonus          : OFF\n");
+        printf("Weather and obstacles : OFF (simple race)\n");
     printf("\n  ID   Car      Speed   Position\n");
     for (int i = 0; i < num_cars; i++)
         printf("  %d    %-8s %d       %d\n", cars[i].id, cars[i].name, cars[i].speed, cars[i].position);

@@ -8,7 +8,7 @@
 struct Car cars[MAX_CARS];
 int num_cars;
 int quantum;
-int bonus;
+int bonus = 1;   // weather, obstacles and boosts (0 = simple race)
 int current_car = -1;
 int race_over = 0;
 int finished = 0;
@@ -27,24 +27,23 @@ int main(int argc, char *argv[]) {
 
     srand(time(NULL));
 
-    // input: ./race <quantum> <cars> <bonus>  or ask the user
-    if (argc == 4) {
+    // input: ./race <quantum> <cars> [0]  or ask the user
+    if (argc == 3 || argc == 4) {
         quantum = atoi(argv[1]);
         num_cars = atoi(argv[2]);
-        bonus = atoi(argv[3]);
+        if (argc == 4)
+            bonus = atoi(argv[3]);
     } else {
         printf("Enter time quantum (steps per turn, 1 to 10): ");
         scanf("%d", &quantum);
         printf("Enter number of cars (3 to 6): ");
         scanf("%d", &num_cars);
-        printf("Enable bonus? (1 = yes, 0 = no): ");
-        scanf("%d", &bonus);
         printf("\n");
     }
 
     if (quantum < 1 || quantum > 10 || num_cars < 3 || num_cars > MAX_CARS) {
         printf("Wrong input. Quantum must be 1 to 10 and cars must be 3 to 6\n");
-        printf("Usage: ./race <quantum> <cars> <bonus>\n");
+        printf("Usage: ./race <quantum> <cars> [0 = simple race]\n");
         return 1;
     }
 

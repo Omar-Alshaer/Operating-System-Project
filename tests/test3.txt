@@ -2,7 +2,7 @@
 Finish line    : 100 units
 Time quantum   : 3 steps (1 step = 100 ms)
 Number of cars : 4
-Bonus          : OFF
+Weather and obstacles : OFF (simple race)
 
   ID   Car      Speed   Position
   0    Red      5       0

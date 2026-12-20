@@ -9,7 +9,7 @@ nocolor() {
     sed 's/\x1b\[[0-9;]*m//g'
 }
 
-echo "Test 1: normal race (quantum 2, 3 cars, no bonus)"
+echo "Test 1: normal race (quantum 2, 3 cars, simple race)"
 ./race 2 3 0 | nocolor > tests/test1.txt
 grep "Scheduler" tests/test1.txt | head -6
 echo
@@ -25,7 +25,7 @@ echo "Cycles with quantum 1: $(grep -c Cycle tests/test2_q1.txt)"
 echo "Cycles with quantum 5: $(grep -c Cycle tests/test2_q5.txt)"
 echo
 
-echo "Test 3: car finishes early (quantum 3, 4 cars, no bonus)"
+echo "Test 3: car finishes early (quantum 3, 4 cars, simple race)"
 ./race 3 4 0 | nocolor > tests/test3.txt
 grep "WINNER" tests/test3.txt
 grep -m2 "skip" tests/test3.txt
@@ -40,7 +40,7 @@ if command -v valgrind > /dev/null; then
 fi
 echo
 
-echo "Test 5: race termination (quantum 3, 4 cars, bonus)"
+echo "Test 5: race termination (quantum 3, 4 cars, weather and obstacles)"
 ./race 3 4 1 | nocolor > tests/test5.txt
 grep "Race over\|Race stopped" tests/test5.txt
 echo

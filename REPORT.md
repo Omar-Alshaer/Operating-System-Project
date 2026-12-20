@@ -19,9 +19,8 @@ This is an individual project, so there are no other team members.
 
 ## 2. How the Program Works
 
-When the program starts, the user enters the time quantum (1 to 10), the number
-of cars (3 to 6) and if the bonus features are on or off. They can also be given
-as arguments, for example `./race 3 4 1`.
+When the program starts, the user enters the time quantum (1 to 10) and the number
+of cars (3 to 6). They can also be given as arguments, for example `./race 3 4`.
 
 The finish line is 100 units for all cars. All cars start at position 0 and
 every car has a base speed: Red 5, Blue 3, Green 4, Yellow 2, Purple 3 and
@@ -117,7 +116,11 @@ and then destroys the semaphores and the mutex.
 
 ## 6. Bonus Features
 
-All the bonus features work when bonus is 1:
+The weather, obstacles, boosts and breakdowns are part of the race, so they are
+always on. A third argument of 0, like `./race 3 4 0`, gives a simple race without
+them, and I used it in the tests to show the plain Round Robin order.
+
+These are the features:
 
 1. **Obstacles:** in every step there is a 10% chance the car hits an obstacle
    and its move is cut in half.

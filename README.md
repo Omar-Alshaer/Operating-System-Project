@@ -64,14 +64,21 @@ Run the program and enter the input:
 ```
 Enter time quantum (steps per turn, 1 to 10): 3
 Enter number of cars (3 to 6): 4
-Enable bonus? (1 = yes, 0 = no): 1
 ```
 
 Or give the input as arguments:
 
 ```bash
-./race <quantum> <cars> <bonus>
-./race 3 4 1
+./race <quantum> <cars>
+./race 3 4
+```
+
+The weather, obstacles, boosts and breakdowns are part of the race, so they are
+always on. For a simple race without them add 0 at the end, the tests use this to
+show the plain Round Robin order:
+
+```bash
+./race 3 4 0
 ```
 
 The quantum is measured in steps. In one step the car moves its speed one time

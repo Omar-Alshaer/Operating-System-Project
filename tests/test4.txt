@@ -2,7 +2,7 @@
 Finish line    : 100 units
 Time quantum   : 2 steps (1 step = 100 ms)
 Number of cars : 6
-Bonus          : ON
+Weather and obstacles : ON
 
   ID   Car      Speed   Position
   0    Red      5       0
@@ -15,10 +15,9 @@ Bonus          : ON
 
 ================== Cycle 1 ==================
 Scheduler: turn of Red (quantum = 2 steps)
-   Red hit an obstacle and slowed down
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===R                                              |   7  WAITING
+   Red      |=====R                                            |  10  WAITING
    Blue     |B                                                 |   0  WAITING
    Green    |G                                                 |   0  WAITING
    Yellow   |Y                                                 |   0  WAITING
@@ -26,22 +25,22 @@ Scheduler: turn of Red (quantum = 2 steps)
    Cyan     |C                                                 |   0  WAITING
 
 Scheduler: turn of Blue (quantum = 2 steps)
-   Blue hit an obstacle and slowed down
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===R                                              |   7  WAITING
-   Blue     |==B                                               |   4  WAITING
+   Red      |=====R                                            |  10  WAITING
+   Blue     |===B                                              |   6  WAITING
    Green    |G                                                 |   0  WAITING
    Yellow   |Y                                                 |   0  WAITING
    Purple   |P                                                 |   0  WAITING
    Cyan     |C                                                 |   0  WAITING
 
 Scheduler: turn of Green (quantum = 2 steps)
+   Green hit an obstacle and slowed down
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===R                                              |   7  WAITING
-   Blue     |==B                                               |   4  WAITING
-   Green    |====G                                             |   8  WAITING
+   Red      |=====R                                            |  10  WAITING
+   Blue     |===B                                              |   6  WAITING
+   Green    |===G                                              |   6  WAITING
    Yellow   |Y                                                 |   0  WAITING
    Purple   |P                                                 |   0  WAITING
    Cyan     |C                                                 |   0  WAITING
@@ -49,842 +48,843 @@ Scheduler: turn of Green (quantum = 2 steps)
 Scheduler: turn of Yellow (quantum = 2 steps)
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===R                                              |   7  WAITING
-   Blue     |==B                                               |   4  WAITING
-   Green    |====G                                             |   8  WAITING
+   Red      |=====R                                            |  10  WAITING
+   Blue     |===B                                              |   6  WAITING
+   Green    |===G                                              |   6  WAITING
    Yellow   |==Y                                               |   4  WAITING
    Purple   |P                                                 |   0  WAITING
    Cyan     |C                                                 |   0  WAITING
 
 Scheduler: turn of Purple (quantum = 2 steps)
+   Purple hit an obstacle and slowed down
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===R                                              |   7  WAITING
-   Blue     |==B                                               |   4  WAITING
-   Green    |====G                                             |   8  WAITING
+   Red      |=====R                                            |  10  WAITING
+   Blue     |===B                                              |   6  WAITING
+   Green    |===G                                              |   6  WAITING
    Yellow   |==Y                                               |   4  WAITING
-   Purple   |===P                                              |   6  WAITING
+   Purple   |==P                                               |   4  WAITING
    Cyan     |C                                                 |   0  WAITING
 
 Scheduler: turn of Cyan (quantum = 2 steps)
+   Cyan had a breakdown, it will lose the next turn
+   Cyan hit an obstacle and slowed down
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===R                                              |   7  WAITING
-   Blue     |==B                                               |   4  WAITING
-   Green    |====G                                             |   8  WAITING
+   Red      |=====R                                            |  10  WAITING
+   Blue     |===B                                              |   6  WAITING
+   Green    |===G                                              |   6  WAITING
    Yellow   |==Y                                               |   4  WAITING
-   Purple   |===P                                              |   6  WAITING
-   Cyan     |====C                                             |   8  WAITING
+   Purple   |==P                                               |   4  WAITING
+   Cyan     |===C                                              |   6  BLOCKED
 
 ================== Cycle 2 ==================
 Scheduler: turn of Red (quantum = 2 steps)
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |========R                                         |  17  WAITING
-   Blue     |==B                                               |   4  WAITING
-   Green    |====G                                             |   8  WAITING
+   Red      |==========R                                       |  20  WAITING
+   Blue     |===B                                              |   6  WAITING
+   Green    |===G                                              |   6  WAITING
    Yellow   |==Y                                               |   4  WAITING
-   Purple   |===P                                              |   6  WAITING
-   Cyan     |====C                                             |   8  WAITING
+   Purple   |==P                                               |   4  WAITING
+   Cyan     |===C                                              |   6  BLOCKED
 
 Scheduler: turn of Blue (quantum = 2 steps)
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |========R                                         |  17  WAITING
-   Blue     |=====B                                            |  10  WAITING
-   Green    |====G                                             |   8  WAITING
+   Red      |==========R                                       |  20  WAITING
+   Blue     |======B                                           |  12  WAITING
+   Green    |===G                                              |   6  WAITING
    Yellow   |==Y                                               |   4  WAITING
-   Purple   |===P                                              |   6  WAITING
-   Cyan     |====C                                             |   8  WAITING
+   Purple   |==P                                               |   4  WAITING
+   Cyan     |===C                                              |   6  BLOCKED
 
 Scheduler: turn of Green (quantum = 2 steps)
-   Green got a short boost
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |========R                                         |  17  WAITING
-   Blue     |=====B                                            |  10  WAITING
-   Green    |==========G                                       |  20  WAITING
+   Red      |==========R                                       |  20  WAITING
+   Blue     |======B                                           |  12  WAITING
+   Green    |=======G                                          |  14  WAITING
    Yellow   |==Y                                               |   4  WAITING
-   Purple   |===P                                              |   6  WAITING
-   Cyan     |====C                                             |   8  WAITING
-
-Scheduler: turn of Yellow (quantum = 2 steps)
-
-   [Weather] the weather changed to RAIN
-
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |========R                                         |  17  WAITING
-   Blue     |=====B                                            |  10  WAITING
-   Green    |==========G                                       |  20  WAITING
-   Yellow   |====Y                                             |   8  WAITING
-   Purple   |===P                                              |   6  WAITING
-   Cyan     |====C                                             |   8  WAITING
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Purple knows the weather is now RAIN
-   Purple had a breakdown, it will lose the next turn
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |========R                                         |  17  WAITING
-   Blue     |=====B                                            |  10  WAITING
-   Green    |==========G                                       |  20  WAITING
-   Yellow   |====Y                                             |   8  WAITING
-   Purple   |=====P                                            |  10  BLOCKED
-   Cyan     |====C                                             |   8  WAITING
-
-Scheduler: turn of Cyan (quantum = 2 steps)
-   Cyan knows the weather is now RAIN
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |========R                                         |  17  WAITING
-   Blue     |=====B                                            |  10  WAITING
-   Green    |==========G                                       |  20  WAITING
-   Yellow   |====Y                                             |   8  WAITING
-   Purple   |=====P                                            |  10  BLOCKED
-   Cyan     |=======C                                          |  14  WAITING
-
-================== Cycle 3 ==================
-Scheduler: turn of Red (quantum = 2 steps)
-   Red knows the weather is now RAIN
-   Red hit an obstacle and slowed down
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===========R                                      |  23  WAITING
-   Blue     |=====B                                            |  10  WAITING
-   Green    |==========G                                       |  20  WAITING
-   Yellow   |====Y                                             |   8  WAITING
-   Purple   |=====P                                            |  10  BLOCKED
-   Cyan     |=======C                                          |  14  WAITING
-
-Scheduler: turn of Blue (quantum = 2 steps)
-   Blue knows the weather is now RAIN
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===========R                                      |  23  WAITING
-   Blue     |=======B                                          |  14  WAITING
-   Green    |==========G                                       |  20  WAITING
-   Yellow   |====Y                                             |   8  WAITING
-   Purple   |=====P                                            |  10  BLOCKED
-   Cyan     |=======C                                          |  14  WAITING
-
-Scheduler: turn of Green (quantum = 2 steps)
-   Green knows the weather is now RAIN
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===========R                                      |  23  WAITING
-   Blue     |=======B                                          |  14  WAITING
-   Green    |=============G                                    |  26  WAITING
-   Yellow   |====Y                                             |   8  WAITING
-   Purple   |=====P                                            |  10  BLOCKED
-   Cyan     |=======C                                          |  14  WAITING
-
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow knows the weather is now RAIN
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===========R                                      |  23  WAITING
-   Blue     |=======B                                          |  14  WAITING
-   Green    |=============G                                    |  26  WAITING
-   Yellow   |=====Y                                            |  10  WAITING
-   Purple   |=====P                                            |  10  BLOCKED
-   Cyan     |=======C                                          |  14  WAITING
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Purple is broken and loses this turn
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===========R                                      |  23  WAITING
-   Blue     |=======B                                          |  14  WAITING
-   Green    |=============G                                    |  26  WAITING
-   Yellow   |=====Y                                            |  10  WAITING
-   Purple   |=====P                                            |  10  WAITING
-   Cyan     |=======C                                          |  14  WAITING
-
-Scheduler: turn of Cyan (quantum = 2 steps)
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===========R                                      |  23  WAITING
-   Blue     |=======B                                          |  14  WAITING
-   Green    |=============G                                    |  26  WAITING
-   Yellow   |=====Y                                            |  10  WAITING
-   Purple   |=====P                                            |  10  WAITING
-   Cyan     |==========C                                       |  20  WAITING
-
-================== Cycle 4 ==================
-Scheduler: turn of Red (quantum = 2 steps)
-   Red entered a boost zone
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============R                                  |  31  WAITING
-   Blue     |=======B                                          |  14  WAITING
-   Green    |=============G                                    |  26  WAITING
-   Yellow   |=====Y                                            |  10  WAITING
-   Purple   |=====P                                            |  10  WAITING
-   Cyan     |==========C                                       |  20  WAITING
-
-Scheduler: turn of Blue (quantum = 2 steps)
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============R                                  |  31  WAITING
-   Blue     |=========B                                        |  18  WAITING
-   Green    |=============G                                    |  26  WAITING
-   Yellow   |=====Y                                            |  10  WAITING
-   Purple   |=====P                                            |  10  WAITING
-   Cyan     |==========C                                       |  20  WAITING
-
-Scheduler: turn of Green (quantum = 2 steps)
-   Green entered a boost zone
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============R                                  |  31  WAITING
-   Blue     |=========B                                        |  18  WAITING
-   Green    |================G                                 |  32  WAITING
-   Yellow   |=====Y                                            |  10  WAITING
-   Purple   |=====P                                            |  10  WAITING
-   Cyan     |==========C                                       |  20  WAITING
-
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============R                                  |  31  WAITING
-   Blue     |=========B                                        |  18  WAITING
-   Green    |================G                                 |  32  WAITING
-   Yellow   |======Y                                           |  12  WAITING
-   Purple   |=====P                                            |  10  WAITING
-   Cyan     |==========C                                       |  20  WAITING
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============R                                  |  31  WAITING
-   Blue     |=========B                                        |  18  WAITING
-   Green    |================G                                 |  32  WAITING
-   Yellow   |======Y                                           |  12  WAITING
-   Purple   |=======P                                          |  14  WAITING
-   Cyan     |==========C                                       |  20  WAITING
-
-Scheduler: turn of Cyan (quantum = 2 steps)
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============R                                  |  31  WAITING
-   Blue     |=========B                                        |  18  WAITING
-   Green    |================G                                 |  32  WAITING
-   Yellow   |======Y                                           |  12  WAITING
-   Purple   |=======P                                          |  14  WAITING
-   Cyan     |=============C                                    |  26  WAITING
-
-================== Cycle 5 ==================
-Scheduler: turn of Red (quantum = 2 steps)
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=====================R                            |  43  WAITING
-   Blue     |=========B                                        |  18  WAITING
-   Green    |================G                                 |  32  WAITING
-   Yellow   |======Y                                           |  12  WAITING
-   Purple   |=======P                                          |  14  WAITING
-   Cyan     |=============C                                    |  26  WAITING
-
-Scheduler: turn of Blue (quantum = 2 steps)
-   Blue got a short boost
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=====================R                            |  43  WAITING
-   Blue     |=============B                                    |  26  WAITING
-   Green    |================G                                 |  32  WAITING
-   Yellow   |======Y                                           |  12  WAITING
-   Purple   |=======P                                          |  14  WAITING
-   Cyan     |=============C                                    |  26  WAITING
-
-Scheduler: turn of Green (quantum = 2 steps)
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=====================R                            |  43  WAITING
-   Blue     |=============B                                    |  26  WAITING
-   Green    |=====================G                            |  42  WAITING
-   Yellow   |======Y                                           |  12  WAITING
-   Purple   |=======P                                          |  14  WAITING
-   Cyan     |=============C                                    |  26  WAITING
+   Purple   |==P                                               |   4  WAITING
+   Cyan     |===C                                              |   6  BLOCKED
 
 Scheduler: turn of Yellow (quantum = 2 steps)
    Yellow hit an obstacle and slowed down
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=====================R                            |  43  WAITING
-   Blue     |=============B                                    |  26  WAITING
-   Green    |=====================G                            |  42  WAITING
-   Yellow   |=======Y                                          |  14  WAITING
-   Purple   |=======P                                          |  14  WAITING
-   Cyan     |=============C                                    |  26  WAITING
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=====================R                            |  43  WAITING
-   Blue     |=============B                                    |  26  WAITING
-   Green    |=====================G                            |  42  WAITING
-   Yellow   |=======Y                                          |  14  WAITING
-   Purple   |=========P                                        |  18  WAITING
-   Cyan     |=============C                                    |  26  WAITING
-
-Scheduler: turn of Cyan (quantum = 2 steps)
-   Cyan entered a boost zone
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=====================R                            |  43  WAITING
-   Blue     |=============B                                    |  26  WAITING
-   Green    |=====================G                            |  42  WAITING
-   Yellow   |=======Y                                          |  14  WAITING
-   Purple   |=========P                                        |  18  WAITING
-   Cyan     |================C                                 |  32  WAITING
-
-================== Cycle 6 ==================
-Scheduler: turn of Red (quantum = 2 steps)
 
    [Weather] the weather changed to FOG
 
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |==========================R                       |  53  WAITING
-   Blue     |=============B                                    |  26  WAITING
-   Green    |=====================G                            |  42  WAITING
-   Yellow   |=======Y                                          |  14  WAITING
-   Purple   |=========P                                        |  18  WAITING
-   Cyan     |================C                                 |  32  WAITING
+   Red      |==========R                                       |  20  WAITING
+   Blue     |======B                                           |  12  WAITING
+   Green    |=======G                                          |  14  WAITING
+   Yellow   |===Y                                              |   7  WAITING
+   Purple   |==P                                               |   4  WAITING
+   Cyan     |===C                                              |   6  BLOCKED
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple knows the weather is now FOG
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |==========R                                       |  20  WAITING
+   Blue     |======B                                           |  12  WAITING
+   Green    |=======G                                          |  14  WAITING
+   Yellow   |===Y                                              |   7  WAITING
+   Purple   |===P                                              |   6  WAITING
+   Cyan     |===C                                              |   6  BLOCKED
+
+Scheduler: turn of Cyan (quantum = 2 steps)
+   Cyan knows the weather is now FOG
+   Cyan is broken and loses this turn
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |==========R                                       |  20  WAITING
+   Blue     |======B                                           |  12  WAITING
+   Green    |=======G                                          |  14  WAITING
+   Yellow   |===Y                                              |   7  WAITING
+   Purple   |===P                                              |   6  WAITING
+   Cyan     |===C                                              |   6  WAITING
+
+================== Cycle 3 ==================
+Scheduler: turn of Red (quantum = 2 steps)
+   Red knows the weather is now FOG
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=============R                                    |  26  WAITING
+   Blue     |======B                                           |  12  WAITING
+   Green    |=======G                                          |  14  WAITING
+   Yellow   |===Y                                              |   7  WAITING
+   Purple   |===P                                              |   6  WAITING
+   Cyan     |===C                                              |   6  WAITING
 
 Scheduler: turn of Blue (quantum = 2 steps)
    Blue knows the weather is now FOG
+   Blue hit an obstacle and slowed down
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |==========================R                       |  53  WAITING
-   Blue     |==============B                                   |  28  WAITING
-   Green    |=====================G                            |  42  WAITING
-   Yellow   |=======Y                                          |  14  WAITING
-   Purple   |=========P                                        |  18  WAITING
-   Cyan     |================C                                 |  32  WAITING
+   Red      |=============R                                    |  26  WAITING
+   Blue     |=======B                                          |  14  WAITING
+   Green    |=======G                                          |  14  WAITING
+   Yellow   |===Y                                              |   7  WAITING
+   Purple   |===P                                              |   6  WAITING
+   Cyan     |===C                                              |   6  WAITING
 
 Scheduler: turn of Green (quantum = 2 steps)
    Green knows the weather is now FOG
-   Green got a short boost
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |==========================R                       |  53  WAITING
-   Blue     |==============B                                   |  28  WAITING
-   Green    |=========================G                        |  50  WAITING
-   Yellow   |=======Y                                          |  14  WAITING
-   Purple   |=========P                                        |  18  WAITING
-   Cyan     |================C                                 |  32  WAITING
+   Red      |=============R                                    |  26  WAITING
+   Blue     |=======B                                          |  14  WAITING
+   Green    |=========G                                        |  18  WAITING
+   Yellow   |===Y                                              |   7  WAITING
+   Purple   |===P                                              |   6  WAITING
+   Cyan     |===C                                              |   6  WAITING
 
 Scheduler: turn of Yellow (quantum = 2 steps)
    Yellow knows the weather is now FOG
    Yellow hit an obstacle and slowed down
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |==========================R                       |  53  WAITING
-   Blue     |==============B                                   |  28  WAITING
-   Green    |=========================G                        |  50  WAITING
-   Yellow   |========Y                                         |  16  WAITING
-   Purple   |=========P                                        |  18  WAITING
-   Cyan     |================C                                 |  32  WAITING
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Purple knows the weather is now FOG
-   Purple hit an obstacle and slowed down
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |==========================R                       |  53  WAITING
-   Blue     |==============B                                   |  28  WAITING
-   Green    |=========================G                        |  50  WAITING
-   Yellow   |========Y                                         |  16  WAITING
-   Purple   |==========P                                       |  20  WAITING
-   Cyan     |================C                                 |  32  WAITING
-
-Scheduler: turn of Cyan (quantum = 2 steps)
-   Cyan knows the weather is now FOG
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |==========================R                       |  53  WAITING
-   Blue     |==============B                                   |  28  WAITING
-   Green    |=========================G                        |  50  WAITING
-   Yellow   |========Y                                         |  16  WAITING
-   Purple   |==========P                                       |  20  WAITING
-   Cyan     |====================C                             |  40  WAITING
-
-================== Cycle 7 ==================
-Scheduler: turn of Red (quantum = 2 steps)
-   Red knows the weather is now FOG
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=============================R                    |  59  WAITING
-   Blue     |==============B                                   |  28  WAITING
-   Green    |=========================G                        |  50  WAITING
-   Yellow   |========Y                                         |  16  WAITING
-   Purple   |==========P                                       |  20  WAITING
-   Cyan     |====================C                             |  40  WAITING
-
-Scheduler: turn of Blue (quantum = 2 steps)
-   Blue entered a boost zone
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=============================R                    |  59  WAITING
-   Blue     |===============B                                  |  30  WAITING
-   Green    |=========================G                        |  50  WAITING
-   Yellow   |========Y                                         |  16  WAITING
-   Purple   |==========P                                       |  20  WAITING
-   Cyan     |====================C                             |  40  WAITING
-
-Scheduler: turn of Green (quantum = 2 steps)
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=============================R                    |  59  WAITING
-   Blue     |===============B                                  |  30  WAITING
-   Green    |===========================G                      |  54  WAITING
-   Yellow   |========Y                                         |  16  WAITING
-   Purple   |==========P                                       |  20  WAITING
-   Cyan     |====================C                             |  40  WAITING
-
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=============================R                    |  59  WAITING
-   Blue     |===============B                                  |  30  WAITING
-   Green    |===========================G                      |  54  WAITING
-   Yellow   |=========Y                                        |  18  WAITING
-   Purple   |==========P                                       |  20  WAITING
-   Cyan     |====================C                             |  40  WAITING
+   Red      |=============R                                    |  26  WAITING
+   Blue     |=======B                                          |  14  WAITING
+   Green    |=========G                                        |  18  WAITING
+   Yellow   |====Y                                             |   9  WAITING
+   Purple   |===P                                              |   6  WAITING
+   Cyan     |===C                                              |   6  WAITING
 
 Scheduler: turn of Purple (quantum = 2 steps)
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |=============================R                    |  59  WAITING
-   Blue     |===============B                                  |  30  WAITING
-   Green    |===========================G                      |  54  WAITING
-   Yellow   |=========Y                                        |  18  WAITING
-   Purple   |===========P                                      |  22  WAITING
-   Cyan     |====================C                             |  40  WAITING
+   Red      |=============R                                    |  26  WAITING
+   Blue     |=======B                                          |  14  WAITING
+   Green    |=========G                                        |  18  WAITING
+   Yellow   |====Y                                             |   9  WAITING
+   Purple   |====P                                             |   8  WAITING
+   Cyan     |===C                                              |   6  WAITING
 
 Scheduler: turn of Cyan (quantum = 2 steps)
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |=============================R                    |  59  WAITING
-   Blue     |===============B                                  |  30  WAITING
-   Green    |===========================G                      |  54  WAITING
-   Yellow   |=========Y                                        |  18  WAITING
-   Purple   |===========P                                      |  22  WAITING
-   Cyan     |=======================C                          |  46  WAITING
+   Red      |=============R                                    |  26  WAITING
+   Blue     |=======B                                          |  14  WAITING
+   Green    |=========G                                        |  18  WAITING
+   Yellow   |====Y                                             |   9  WAITING
+   Purple   |====P                                             |   8  WAITING
+   Cyan     |=====C                                            |  10  WAITING
 
-================== Cycle 8 ==================
+================== Cycle 4 ==================
 Scheduler: turn of Red (quantum = 2 steps)
    Red hit an obstacle and slowed down
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============================R                  |  63  WAITING
-   Blue     |===============B                                  |  30  WAITING
-   Green    |===========================G                      |  54  WAITING
-   Yellow   |=========Y                                        |  18  WAITING
-   Purple   |===========P                                      |  22  WAITING
-   Cyan     |=======================C                          |  46  WAITING
-
-Scheduler: turn of Blue (quantum = 2 steps)
-   Blue got a short boost
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============================R                  |  63  WAITING
-   Blue     |==================B                               |  36  WAITING
-   Green    |===========================G                      |  54  WAITING
-   Yellow   |=========Y                                        |  18  WAITING
-   Purple   |===========P                                      |  22  WAITING
-   Cyan     |=======================C                          |  46  WAITING
-
-Scheduler: turn of Green (quantum = 2 steps)
-   Green hit an obstacle and slowed down
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============================R                  |  63  WAITING
-   Blue     |==================B                               |  36  WAITING
-   Green    |============================G                     |  57  WAITING
-   Yellow   |=========Y                                        |  18  WAITING
-   Purple   |===========P                                      |  22  WAITING
-   Cyan     |=======================C                          |  46  WAITING
-
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============================R                  |  63  WAITING
-   Blue     |==================B                               |  36  WAITING
-   Green    |============================G                     |  57  WAITING
-   Yellow   |==========Y                                       |  20  WAITING
-   Purple   |===========P                                      |  22  WAITING
-   Cyan     |=======================C                          |  46  WAITING
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Purple hit an obstacle and slowed down
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============================R                  |  63  WAITING
-   Blue     |==================B                               |  36  WAITING
-   Green    |============================G                     |  57  WAITING
-   Yellow   |==========Y                                       |  20  WAITING
-   Purple   |============P                                     |  24  WAITING
-   Cyan     |=======================C                          |  46  WAITING
-
-Scheduler: turn of Cyan (quantum = 2 steps)
-   Cyan got a short boost
-   Weather: FOG   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===============================R                  |  63  WAITING
-   Blue     |==================B                               |  36  WAITING
-   Green    |============================G                     |  57  WAITING
-   Yellow   |==========Y                                       |  20  WAITING
-   Purple   |============P                                     |  24  WAITING
-   Cyan     |===========================C                      |  54  WAITING
-
-================== Cycle 9 ==================
-Scheduler: turn of Red (quantum = 2 steps)
-   Red had a breakdown, it will lose the next turn
    Red entered a boost zone
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  BLOCKED
-   Blue     |==================B                               |  36  WAITING
-   Green    |============================G                     |  57  WAITING
-   Yellow   |==========Y                                       |  20  WAITING
-   Purple   |============P                                     |  24  WAITING
-   Cyan     |===========================C                      |  54  WAITING
+   Red      |===============R                                  |  30  WAITING
+   Blue     |=======B                                          |  14  WAITING
+   Green    |=========G                                        |  18  WAITING
+   Yellow   |====Y                                             |   9  WAITING
+   Purple   |====P                                             |   8  WAITING
+   Cyan     |=====C                                            |  10  WAITING
+
+Scheduler: turn of Blue (quantum = 2 steps)
+   Blue hit an obstacle and slowed down
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============R                                  |  30  WAITING
+   Blue     |========B                                         |  16  WAITING
+   Green    |=========G                                        |  18  WAITING
+   Yellow   |====Y                                             |   9  WAITING
+   Purple   |====P                                             |   8  WAITING
+   Cyan     |=====C                                            |  10  WAITING
+
+Scheduler: turn of Green (quantum = 2 steps)
+   Green hit an obstacle and slowed down
+   Green hit an obstacle and slowed down
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============R                                  |  30  WAITING
+   Blue     |========B                                         |  16  WAITING
+   Green    |==========G                                       |  20  WAITING
+   Yellow   |====Y                                             |   9  WAITING
+   Purple   |====P                                             |   8  WAITING
+   Cyan     |=====C                                            |  10  WAITING
+
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============R                                  |  30  WAITING
+   Blue     |========B                                         |  16  WAITING
+   Green    |==========G                                       |  20  WAITING
+   Yellow   |=====Y                                            |  11  WAITING
+   Purple   |====P                                             |   8  WAITING
+   Cyan     |=====C                                            |  10  WAITING
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============R                                  |  30  WAITING
+   Blue     |========B                                         |  16  WAITING
+   Green    |==========G                                       |  20  WAITING
+   Yellow   |=====Y                                            |  11  WAITING
+   Purple   |=====P                                            |  10  WAITING
+   Cyan     |=====C                                            |  10  WAITING
+
+Scheduler: turn of Cyan (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============R                                  |  30  WAITING
+   Blue     |========B                                         |  16  WAITING
+   Green    |==========G                                       |  20  WAITING
+   Yellow   |=====Y                                            |  11  WAITING
+   Purple   |=====P                                            |  10  WAITING
+   Cyan     |=======C                                          |  14  WAITING
+
+================== Cycle 5 ==================
+Scheduler: turn of Red (quantum = 2 steps)
+   Red got a short boost
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |====================R                             |  40  WAITING
+   Blue     |========B                                         |  16  WAITING
+   Green    |==========G                                       |  20  WAITING
+   Yellow   |=====Y                                            |  11  WAITING
+   Purple   |=====P                                            |  10  WAITING
+   Cyan     |=======C                                          |  14  WAITING
 
 Scheduler: turn of Blue (quantum = 2 steps)
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  BLOCKED
-   Blue     |===================B                              |  38  WAITING
-   Green    |============================G                     |  57  WAITING
-   Yellow   |==========Y                                       |  20  WAITING
-   Purple   |============P                                     |  24  WAITING
-   Cyan     |===========================C                      |  54  WAITING
+   Red      |====================R                             |  40  WAITING
+   Blue     |=========B                                        |  18  WAITING
+   Green    |==========G                                       |  20  WAITING
+   Yellow   |=====Y                                            |  11  WAITING
+   Purple   |=====P                                            |  10  WAITING
+   Cyan     |=======C                                          |  14  WAITING
 
 Scheduler: turn of Green (quantum = 2 steps)
-   Green had a breakdown, it will lose the next turn
-
-   [Weather] the weather changed to RAIN
-
-   Weather: RAIN   (+ is a boost zone)
+   Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  BLOCKED
-   Blue     |===================B                              |  38  WAITING
-   Green    |==============================G                   |  61  BLOCKED
-   Yellow   |==========Y                                       |  20  WAITING
-   Purple   |============P                                     |  24  WAITING
-   Cyan     |===========================C                      |  54  WAITING
+   Red      |====================R                             |  40  WAITING
+   Blue     |=========B                                        |  18  WAITING
+   Green    |============G                                     |  24  WAITING
+   Yellow   |=====Y                                            |  11  WAITING
+   Purple   |=====P                                            |  10  WAITING
+   Cyan     |=======C                                          |  14  WAITING
 
 Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow knows the weather is now RAIN
-   Weather: RAIN   (+ is a boost zone)
+   Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  BLOCKED
-   Blue     |===================B                              |  38  WAITING
-   Green    |==============================G                   |  61  BLOCKED
-   Yellow   |===========Y                                      |  22  WAITING
-   Purple   |============P                                     |  24  WAITING
-   Cyan     |===========================C                      |  54  WAITING
+   Red      |====================R                             |  40  WAITING
+   Blue     |=========B                                        |  18  WAITING
+   Green    |============G                                     |  24  WAITING
+   Yellow   |======Y                                           |  13  WAITING
+   Purple   |=====P                                            |  10  WAITING
+   Cyan     |=======C                                          |  14  WAITING
 
 Scheduler: turn of Purple (quantum = 2 steps)
-   Purple knows the weather is now RAIN
-   Purple hit an obstacle and slowed down
-   Weather: RAIN   (+ is a boost zone)
+   Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  BLOCKED
-   Blue     |===================B                              |  38  WAITING
-   Green    |==============================G                   |  61  BLOCKED
-   Yellow   |===========Y                                      |  22  WAITING
-   Purple   |=============P                                    |  27  WAITING
-   Cyan     |===========================C                      |  54  WAITING
+   Red      |====================R                             |  40  WAITING
+   Blue     |=========B                                        |  18  WAITING
+   Green    |============G                                     |  24  WAITING
+   Yellow   |======Y                                           |  13  WAITING
+   Purple   |======P                                           |  12  WAITING
+   Cyan     |=======C                                          |  14  WAITING
 
 Scheduler: turn of Cyan (quantum = 2 steps)
-   Cyan knows the weather is now RAIN
-   Cyan hit an obstacle and slowed down
-   Weather: RAIN   (+ is a boost zone)
+   Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  BLOCKED
-   Blue     |===================B                              |  38  WAITING
-   Green    |==============================G                   |  61  BLOCKED
-   Yellow   |===========Y                                      |  22  WAITING
-   Purple   |=============P                                    |  27  WAITING
-   Cyan     |=============================C                    |  58  WAITING
+   Red      |====================R                             |  40  WAITING
+   Blue     |=========B                                        |  18  WAITING
+   Green    |============G                                     |  24  WAITING
+   Yellow   |======Y                                           |  13  WAITING
+   Purple   |======P                                           |  12  WAITING
+   Cyan     |=========C                                        |  18  WAITING
 
-================== Cycle 10 ==================
-Scheduler: turn of Red (quantum = 2 steps)
-   Red knows the weather is now RAIN
-   Red is broken and loses this turn
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  WAITING
-   Blue     |===================B                              |  38  WAITING
-   Green    |==============================G                   |  61  BLOCKED
-   Yellow   |===========Y                                      |  22  WAITING
-   Purple   |=============P                                    |  27  WAITING
-   Cyan     |=============================C                    |  58  WAITING
-
-Scheduler: turn of Blue (quantum = 2 steps)
-   Blue knows the weather is now RAIN
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  WAITING
-   Blue     |=====================B                            |  42  WAITING
-   Green    |==============================G                   |  61  BLOCKED
-   Yellow   |===========Y                                      |  22  WAITING
-   Purple   |=============P                                    |  27  WAITING
-   Cyan     |=============================C                    |  58  WAITING
-
-Scheduler: turn of Green (quantum = 2 steps)
-   Green knows the weather is now RAIN
-   Green is broken and loses this turn
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  WAITING
-   Blue     |=====================B                            |  42  WAITING
-   Green    |==============================G                   |  61  WAITING
-   Yellow   |===========Y                                      |  22  WAITING
-   Purple   |=============P                                    |  27  WAITING
-   Cyan     |=============================C                    |  58  WAITING
-
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow hit an obstacle and slowed down
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  WAITING
-   Blue     |=====================B                            |  42  WAITING
-   Green    |==============================G                   |  61  WAITING
-   Yellow   |============Y                                     |  24  WAITING
-   Purple   |=============P                                    |  27  WAITING
-   Cyan     |=============================C                    |  58  WAITING
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Purple entered a boost zone
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  WAITING
-   Blue     |=====================B                            |  42  WAITING
-   Green    |==============================G                   |  61  WAITING
-   Yellow   |============Y                                     |  24  WAITING
-   Purple   |===============P                                  |  31  WAITING
-   Cyan     |=============================C                    |  58  WAITING
-
-Scheduler: turn of Cyan (quantum = 2 steps)
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |===================================R              |  71  WAITING
-   Blue     |=====================B                            |  42  WAITING
-   Green    |==============================G                   |  61  WAITING
-   Yellow   |============Y                                     |  24  WAITING
-   Purple   |===============P                                  |  31  WAITING
-   Cyan     |================================C                 |  64  WAITING
-
-================== Cycle 11 ==================
+================== Cycle 6 ==================
 Scheduler: turn of Red (quantum = 2 steps)
    Red got a short boost
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=========================================R        |  83  WAITING
-   Blue     |=====================B                            |  42  WAITING
-   Green    |==============================G                   |  61  WAITING
-   Yellow   |============Y                                     |  24  WAITING
-   Purple   |===============P                                  |  31  WAITING
-   Cyan     |================================C                 |  64  WAITING
-
-Scheduler: turn of Blue (quantum = 2 steps)
-   Blue had a breakdown, it will lose the next turn
-   Weather: RAIN   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=========================================R        |  83  WAITING
-   Blue     |=======================B                          |  46  BLOCKED
-   Green    |==============================G                   |  61  WAITING
-   Yellow   |============Y                                     |  24  WAITING
-   Purple   |===============P                                  |  31  WAITING
-   Cyan     |================================C                 |  64  WAITING
-
-Scheduler: turn of Green (quantum = 2 steps)
-   Green entered a boost zone
 
    [Weather] the weather changed to CLEAR
 
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |=========================================R        |  83  WAITING
-   Blue     |=======================B                          |  46  BLOCKED
-   Green    |=================================G                |  67  WAITING
-   Yellow   |============Y                                     |  24  WAITING
-   Purple   |===============P                                  |  31  WAITING
-   Cyan     |================================C                 |  64  WAITING
-
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow knows the weather is now CLEAR
-   Yellow hit an obstacle and slowed down
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=========================================R        |  83  WAITING
-   Blue     |=======================B                          |  46  BLOCKED
-   Green    |=================================G                |  67  WAITING
-   Yellow   |=============Y                                    |  27  WAITING
-   Purple   |===============P                                  |  31  WAITING
-   Cyan     |================================C                 |  64  WAITING
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Purple knows the weather is now CLEAR
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=========================================R        |  83  WAITING
-   Blue     |=======================B                          |  46  BLOCKED
-   Green    |=================================G                |  67  WAITING
-   Yellow   |=============Y                                    |  27  WAITING
-   Purple   |====================P                             |  41  WAITING
-   Cyan     |================================C                 |  64  WAITING
-
-Scheduler: turn of Cyan (quantum = 2 steps)
-   Cyan knows the weather is now CLEAR
-   Cyan entered a boost zone
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=========================================R        |  83  WAITING
-   Blue     |=======================B                          |  46  BLOCKED
-   Green    |=================================G                |  67  WAITING
-   Yellow   |=============Y                                    |  27  WAITING
-   Purple   |====================P                             |  41  WAITING
-   Cyan     |=====================================C            |  74  WAITING
-
-================== Cycle 12 ==================
-Scheduler: turn of Red (quantum = 2 steps)
-   Red knows the weather is now CLEAR
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |==============================================R   |  93  WAITING
-   Blue     |=======================B                          |  46  BLOCKED
-   Green    |=================================G                |  67  WAITING
-   Yellow   |=============Y                                    |  27  WAITING
-   Purple   |====================P                             |  41  WAITING
-   Cyan     |=====================================C            |  74  WAITING
+   Red      |=========================R                        |  50  WAITING
+   Blue     |=========B                                        |  18  WAITING
+   Green    |============G                                     |  24  WAITING
+   Yellow   |======Y                                           |  13  WAITING
+   Purple   |======P                                           |  12  WAITING
+   Cyan     |=========C                                        |  18  WAITING
 
 Scheduler: turn of Blue (quantum = 2 steps)
    Blue knows the weather is now CLEAR
-   Blue is broken and loses this turn
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |==============================================R   |  93  WAITING
-   Blue     |=======================B                          |  46  WAITING
-   Green    |=================================G                |  67  WAITING
-   Yellow   |=============Y                                    |  27  WAITING
-   Purple   |====================P                             |  41  WAITING
-   Cyan     |=====================================C            |  74  WAITING
+   Red      |=========================R                        |  50  WAITING
+   Blue     |============B                                     |  24  WAITING
+   Green    |============G                                     |  24  WAITING
+   Yellow   |======Y                                           |  13  WAITING
+   Purple   |======P                                           |  12  WAITING
+   Cyan     |=========C                                        |  18  WAITING
 
 Scheduler: turn of Green (quantum = 2 steps)
    Green knows the weather is now CLEAR
    Green had a breakdown, it will lose the next turn
    Green hit an obstacle and slowed down
+   Green entered a boost zone
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |==============================================R   |  93  WAITING
-   Blue     |=======================B                          |  46  WAITING
-   Green    |======================================G           |  76  BLOCKED
-   Yellow   |=============Y                                    |  27  WAITING
-   Purple   |====================P                             |  41  WAITING
-   Cyan     |=====================================C            |  74  WAITING
+   Red      |=========================R                        |  50  WAITING
+   Blue     |============B                                     |  24  WAITING
+   Green    |===============G                                  |  30  BLOCKED
+   Yellow   |======Y                                           |  13  WAITING
+   Purple   |======P                                           |  12  WAITING
+   Cyan     |=========C                                        |  18  WAITING
 
 Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow entered a boost zone
+   Yellow knows the weather is now CLEAR
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |==============================================R   |  93  WAITING
-   Blue     |=======================B                          |  46  WAITING
-   Green    |======================================G           |  76  BLOCKED
-   Yellow   |===============Y                                  |  31  WAITING
-   Purple   |====================P                             |  41  WAITING
-   Cyan     |=====================================C            |  74  WAITING
+   Red      |=========================R                        |  50  WAITING
+   Blue     |============B                                     |  24  WAITING
+   Green    |===============G                                  |  30  BLOCKED
+   Yellow   |========Y                                         |  17  WAITING
+   Purple   |======P                                           |  12  WAITING
+   Cyan     |=========C                                        |  18  WAITING
 
 Scheduler: turn of Purple (quantum = 2 steps)
+   Purple knows the weather is now CLEAR
+   Purple hit an obstacle and slowed down
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |==============================================R   |  93  WAITING
-   Blue     |=======================B                          |  46  WAITING
-   Green    |======================================G           |  76  BLOCKED
-   Yellow   |===============Y                                  |  31  WAITING
-   Purple   |========================P                         |  49  WAITING
-   Cyan     |=====================================C            |  74  WAITING
+   Red      |=========================R                        |  50  WAITING
+   Blue     |============B                                     |  24  WAITING
+   Green    |===============G                                  |  30  BLOCKED
+   Yellow   |========Y                                         |  17  WAITING
+   Purple   |========P                                         |  16  WAITING
+   Cyan     |=========C                                        |  18  WAITING
 
 Scheduler: turn of Cyan (quantum = 2 steps)
+   Cyan knows the weather is now CLEAR
+   Cyan had a breakdown, it will lose the next turn
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
-   Red      |==============================================R   |  93  WAITING
-   Blue     |=======================B                          |  46  WAITING
-   Green    |======================================G           |  76  BLOCKED
-   Yellow   |===============Y                                  |  31  WAITING
-   Purple   |========================P                         |  49  WAITING
-   Cyan     |===========================================C      |  86  WAITING
+   Red      |=========================R                        |  50  WAITING
+   Blue     |============B                                     |  24  WAITING
+   Green    |===============G                                  |  30  BLOCKED
+   Yellow   |========Y                                         |  17  WAITING
+   Purple   |========P                                         |  16  WAITING
+   Cyan     |=============C                                    |  26  BLOCKED
 
-================== Cycle 13 ==================
+================== Cycle 7 ==================
 Scheduler: turn of Red (quantum = 2 steps)
+   Red knows the weather is now CLEAR
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |==============================R                   |  60  WAITING
+   Blue     |============B                                     |  24  WAITING
+   Green    |===============G                                  |  30  BLOCKED
+   Yellow   |========Y                                         |  17  WAITING
+   Purple   |========P                                         |  16  WAITING
+   Cyan     |=============C                                    |  26  BLOCKED
+
+Scheduler: turn of Blue (quantum = 2 steps)
+   Blue had a breakdown, it will lose the next turn
+   Blue entered a boost zone
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |==============================R                   |  60  WAITING
+   Blue     |===============B                                  |  30  BLOCKED
+   Green    |===============G                                  |  30  BLOCKED
+   Yellow   |========Y                                         |  17  WAITING
+   Purple   |========P                                         |  16  WAITING
+   Cyan     |=============C                                    |  26  BLOCKED
+
+Scheduler: turn of Green (quantum = 2 steps)
+   Green is broken and loses this turn
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |==============================R                   |  60  WAITING
+   Blue     |===============B                                  |  30  BLOCKED
+   Green    |===============G                                  |  30  WAITING
+   Yellow   |========Y                                         |  17  WAITING
+   Purple   |========P                                         |  16  WAITING
+   Cyan     |=============C                                    |  26  BLOCKED
+
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow hit an obstacle and slowed down
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |==============================R                   |  60  WAITING
+   Blue     |===============B                                  |  30  BLOCKED
+   Green    |===============G                                  |  30  WAITING
+   Yellow   |==========Y                                       |  20  WAITING
+   Purple   |========P                                         |  16  WAITING
+   Cyan     |=============C                                    |  26  BLOCKED
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple hit an obstacle and slowed down
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |==============================R                   |  60  WAITING
+   Blue     |===============B                                  |  30  BLOCKED
+   Green    |===============G                                  |  30  WAITING
+   Yellow   |==========Y                                       |  20  WAITING
+   Purple   |==========P                                       |  20  WAITING
+   Cyan     |=============C                                    |  26  BLOCKED
+
+Scheduler: turn of Cyan (quantum = 2 steps)
+   Cyan is broken and loses this turn
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |==============================R                   |  60  WAITING
+   Blue     |===============B                                  |  30  BLOCKED
+   Green    |===============G                                  |  30  WAITING
+   Yellow   |==========Y                                       |  20  WAITING
+   Purple   |==========P                                       |  20  WAITING
+   Cyan     |=============C                                    |  26  WAITING
+
+================== Cycle 8 ==================
+Scheduler: turn of Red (quantum = 2 steps)
+   Red entered a boost zone
+
+   [Weather] the weather changed to FOG
+
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |====================================R             |  72  WAITING
+   Blue     |===============B                                  |  30  BLOCKED
+   Green    |===============G                                  |  30  WAITING
+   Yellow   |==========Y                                       |  20  WAITING
+   Purple   |==========P                                       |  20  WAITING
+   Cyan     |=============C                                    |  26  WAITING
+
+Scheduler: turn of Blue (quantum = 2 steps)
+   Blue knows the weather is now FOG
+   Blue is broken and loses this turn
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |====================================R             |  72  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |===============G                                  |  30  WAITING
+   Yellow   |==========Y                                       |  20  WAITING
+   Purple   |==========P                                       |  20  WAITING
+   Cyan     |=============C                                    |  26  WAITING
+
+Scheduler: turn of Green (quantum = 2 steps)
+   Green knows the weather is now FOG
+   Green got a short boost
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |====================================R             |  72  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |===================G                              |  38  WAITING
+   Yellow   |==========Y                                       |  20  WAITING
+   Purple   |==========P                                       |  20  WAITING
+   Cyan     |=============C                                    |  26  WAITING
+
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow knows the weather is now FOG
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |====================================R             |  72  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |===================G                              |  38  WAITING
+   Yellow   |===========Y                                      |  22  WAITING
+   Purple   |==========P                                       |  20  WAITING
+   Cyan     |=============C                                    |  26  WAITING
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple knows the weather is now FOG
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |====================================R             |  72  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |===================G                              |  38  WAITING
+   Yellow   |===========Y                                      |  22  WAITING
+   Purple   |===========P                                      |  22  WAITING
+   Cyan     |=============C                                    |  26  WAITING
+
+Scheduler: turn of Cyan (quantum = 2 steps)
+   Cyan knows the weather is now FOG
+   Cyan entered a boost zone
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |====================================R             |  72  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |===================G                              |  38  WAITING
+   Yellow   |===========Y                                      |  22  WAITING
+   Purple   |===========P                                      |  22  WAITING
+   Cyan     |===============C                                  |  30  WAITING
+
+================== Cycle 9 ==================
+Scheduler: turn of Red (quantum = 2 steps)
+   Red knows the weather is now FOG
+   Red hit an obstacle and slowed down
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=======================================R          |  79  WAITING
+   Blue     |===============B                                  |  30  WAITING
+   Green    |===================G                              |  38  WAITING
+   Yellow   |===========Y                                      |  22  WAITING
+   Purple   |===========P                                      |  22  WAITING
+   Cyan     |===============C                                  |  30  WAITING
+
+Scheduler: turn of Blue (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=======================================R          |  79  WAITING
+   Blue     |==================B                               |  36  WAITING
+   Green    |===================G                              |  38  WAITING
+   Yellow   |===========Y                                      |  22  WAITING
+   Purple   |===========P                                      |  22  WAITING
+   Cyan     |===============C                                  |  30  WAITING
+
+Scheduler: turn of Green (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=======================================R          |  79  WAITING
+   Blue     |==================B                               |  36  WAITING
+   Green    |=====================G                            |  42  WAITING
+   Yellow   |===========Y                                      |  22  WAITING
+   Purple   |===========P                                      |  22  WAITING
+   Cyan     |===============C                                  |  30  WAITING
+
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=======================================R          |  79  WAITING
+   Blue     |==================B                               |  36  WAITING
+   Green    |=====================G                            |  42  WAITING
+   Yellow   |============Y                                     |  24  WAITING
+   Purple   |===========P                                      |  22  WAITING
+   Cyan     |===============C                                  |  30  WAITING
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=======================================R          |  79  WAITING
+   Blue     |==================B                               |  36  WAITING
+   Green    |=====================G                            |  42  WAITING
+   Yellow   |============Y                                     |  24  WAITING
+   Purple   |============P                                     |  24  WAITING
+   Cyan     |===============C                                  |  30  WAITING
+
+Scheduler: turn of Cyan (quantum = 2 steps)
+
+   [Weather] the weather changed to RAIN
+
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=======================================R          |  79  WAITING
+   Blue     |==================B                               |  36  WAITING
+   Green    |=====================G                            |  42  WAITING
+   Yellow   |============Y                                     |  24  WAITING
+   Purple   |============P                                     |  24  WAITING
+   Cyan     |===================C                              |  38  WAITING
+
+================== Cycle 10 ==================
+Scheduler: turn of Red (quantum = 2 steps)
+   Red knows the weather is now RAIN
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===========================================R      |  87  WAITING
+   Blue     |==================B                               |  36  WAITING
+   Green    |=====================G                            |  42  WAITING
+   Yellow   |============Y                                     |  24  WAITING
+   Purple   |============P                                     |  24  WAITING
+   Cyan     |===================C                              |  38  WAITING
+
+Scheduler: turn of Blue (quantum = 2 steps)
+   Blue knows the weather is now RAIN
+   Blue hit an obstacle and slowed down
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===========================================R      |  87  WAITING
+   Blue     |====================B                             |  40  WAITING
+   Green    |=====================G                            |  42  WAITING
+   Yellow   |============Y                                     |  24  WAITING
+   Purple   |============P                                     |  24  WAITING
+   Cyan     |===================C                              |  38  WAITING
+
+Scheduler: turn of Green (quantum = 2 steps)
+   Green knows the weather is now RAIN
+   Green had a breakdown, it will lose the next turn
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===========================================R      |  87  WAITING
+   Blue     |====================B                             |  40  WAITING
+   Green    |========================G                         |  48  BLOCKED
+   Yellow   |============Y                                     |  24  WAITING
+   Purple   |============P                                     |  24  WAITING
+   Cyan     |===================C                              |  38  WAITING
+
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow knows the weather is now RAIN
+   Yellow hit an obstacle and slowed down
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===========================================R      |  87  WAITING
+   Blue     |====================B                             |  40  WAITING
+   Green    |========================G                         |  48  BLOCKED
+   Yellow   |=============Y                                    |  26  WAITING
+   Purple   |============P                                     |  24  WAITING
+   Cyan     |===================C                              |  38  WAITING
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple knows the weather is now RAIN
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===========================================R      |  87  WAITING
+   Blue     |====================B                             |  40  WAITING
+   Green    |========================G                         |  48  BLOCKED
+   Yellow   |=============Y                                    |  26  WAITING
+   Purple   |==============P                                   |  28  WAITING
+   Cyan     |===================C                              |  38  WAITING
+
+Scheduler: turn of Cyan (quantum = 2 steps)
+   Cyan knows the weather is now RAIN
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===========================================R      |  87  WAITING
+   Blue     |====================B                             |  40  WAITING
+   Green    |========================G                         |  48  BLOCKED
+   Yellow   |=============Y                                    |  26  WAITING
+   Purple   |==============P                                   |  28  WAITING
+   Cyan     |=======================C                          |  46  WAITING
+
+================== Cycle 11 ==================
+Scheduler: turn of Red (quantum = 2 steps)
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============================================R  |  95  WAITING
+   Blue     |====================B                             |  40  WAITING
+   Green    |========================G                         |  48  BLOCKED
+   Yellow   |=============Y                                    |  26  WAITING
+   Purple   |==============P                                   |  28  WAITING
+   Cyan     |=======================C                          |  46  WAITING
+
+Scheduler: turn of Blue (quantum = 2 steps)
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============================================R  |  95  WAITING
+   Blue     |======================B                           |  44  WAITING
+   Green    |========================G                         |  48  BLOCKED
+   Yellow   |=============Y                                    |  26  WAITING
+   Purple   |==============P                                   |  28  WAITING
+   Cyan     |=======================C                          |  46  WAITING
+
+Scheduler: turn of Green (quantum = 2 steps)
+   Green is broken and loses this turn
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============================================R  |  95  WAITING
+   Blue     |======================B                           |  44  WAITING
+   Green    |========================G                         |  48  WAITING
+   Yellow   |=============Y                                    |  26  WAITING
+   Purple   |==============P                                   |  28  WAITING
+   Cyan     |=======================C                          |  46  WAITING
+
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============================================R  |  95  WAITING
+   Blue     |======================B                           |  44  WAITING
+   Green    |========================G                         |  48  WAITING
+   Yellow   |==============Y                                   |  28  WAITING
+   Purple   |==============P                                   |  28  WAITING
+   Cyan     |=======================C                          |  46  WAITING
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple entered a boost zone
+
+   [Weather] the weather changed to CLEAR
+
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============================================R  |  95  WAITING
+   Blue     |======================B                           |  44  WAITING
+   Green    |========================G                         |  48  WAITING
+   Yellow   |==============Y                                   |  28  WAITING
+   Purple   |=================P                                |  34  WAITING
+   Cyan     |=======================C                          |  46  WAITING
+
+Scheduler: turn of Cyan (quantum = 2 steps)
+   Cyan knows the weather is now CLEAR
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |===============================================R  |  95  WAITING
+   Blue     |======================B                           |  44  WAITING
+   Green    |========================G                         |  48  WAITING
+   Yellow   |==============Y                                   |  28  WAITING
+   Purple   |=================P                                |  34  WAITING
+   Cyan     |===========================C                      |  54  WAITING
+
+================== Cycle 12 ==================
+Scheduler: turn of Red (quantum = 2 steps)
+   Red knows the weather is now CLEAR
 
    *** Red is the WINNER! ***
 
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=======================B                          |  46  WAITING
-   Green    |======================================G           |  76  BLOCKED
-   Yellow   |===============Y                                  |  31  WAITING
-   Purple   |========================P                         |  49  WAITING
-   Cyan     |===========================================C      |  86  WAITING
+   Blue     |======================B                           |  44  WAITING
+   Green    |========================G                         |  48  WAITING
+   Yellow   |==============Y                                   |  28  WAITING
+   Purple   |=================P                                |  34  WAITING
+   Cyan     |===========================C                      |  54  WAITING
 
+Scheduler: turn of Blue (quantum = 2 steps)
+   Blue knows the weather is now CLEAR
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=========================B                        |  50  WAITING
+   Green    |========================G                         |  48  WAITING
+   Yellow   |==============Y                                   |  28  WAITING
+   Purple   |=================P                                |  34  WAITING
+   Cyan     |===========================C                      |  54  WAITING
+
+Scheduler: turn of Green (quantum = 2 steps)
+   Green knows the weather is now CLEAR
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=========================B                        |  50  WAITING
+   Green    |============================G                     |  56  WAITING
+   Yellow   |==============Y                                   |  28  WAITING
+   Purple   |=================P                                |  34  WAITING
+   Cyan     |===========================C                      |  54  WAITING
+
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow knows the weather is now CLEAR
+   Yellow entered a boost zone
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=========================B                        |  50  WAITING
+   Green    |============================G                     |  56  WAITING
+   Yellow   |=================Y                                |  34  WAITING
+   Purple   |=================P                                |  34  WAITING
+   Cyan     |===========================C                      |  54  WAITING
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple knows the weather is now CLEAR
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=========================B                        |  50  WAITING
+   Green    |============================G                     |  56  WAITING
+   Yellow   |=================Y                                |  34  WAITING
+   Purple   |======================P                           |  44  WAITING
+   Cyan     |===========================C                      |  54  WAITING
+
+Scheduler: turn of Cyan (quantum = 2 steps)
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=========================B                        |  50  WAITING
+   Green    |============================G                     |  56  WAITING
+   Yellow   |=================Y                                |  34  WAITING
+   Purple   |======================P                           |  44  WAITING
+   Cyan     |===============================C                  |  62  WAITING
+
+================== Cycle 13 ==================
+Scheduler: Red already finished, skip it
 Scheduler: turn of Blue (quantum = 2 steps)
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |==========================B                       |  52  WAITING
-   Green    |======================================G           |  76  BLOCKED
-   Yellow   |===============Y                                  |  31  WAITING
-   Purple   |========================P                         |  49  WAITING
-   Cyan     |===========================================C      |  86  WAITING
+   Blue     |============================B                     |  56  WAITING
+   Green    |============================G                     |  56  WAITING
+   Yellow   |=================Y                                |  34  WAITING
+   Purple   |======================P                           |  44  WAITING
+   Cyan     |===============================C                  |  62  WAITING
 
 Scheduler: turn of Green (quantum = 2 steps)
-   Green is broken and loses this turn
+   Green had a breakdown, it will lose the next turn
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |==========================B                       |  52  WAITING
-   Green    |======================================G           |  76  WAITING
-   Yellow   |===============Y                                  |  31  WAITING
-   Purple   |========================P                         |  49  WAITING
-   Cyan     |===========================================C      |  86  WAITING
+   Blue     |============================B                     |  56  WAITING
+   Green    |================================G                 |  64  BLOCKED
+   Yellow   |=================Y                                |  34  WAITING
+   Purple   |======================P                           |  44  WAITING
+   Cyan     |===============================C                  |  62  WAITING
 
 Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow hit an obstacle and slowed down
+   Yellow had a breakdown, it will lose the next turn
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |==========================B                       |  52  WAITING
-   Green    |======================================G           |  76  WAITING
-   Yellow   |==================Y                               |  37  WAITING
-   Purple   |========================P                         |  49  WAITING
-   Cyan     |===========================================C      |  86  WAITING
+   Blue     |============================B                     |  56  WAITING
+   Green    |================================G                 |  64  BLOCKED
+   Yellow   |=====================Y                            |  42  BLOCKED
+   Purple   |======================P                           |  44  WAITING
+   Cyan     |===============================C                  |  62  WAITING
 
 Scheduler: turn of Purple (quantum = 2 steps)
+   Purple hit an obstacle and slowed down
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |==========================B                       |  52  WAITING
-   Green    |======================================G           |  76  WAITING
-   Yellow   |==================Y                               |  37  WAITING
-   Purple   |===========================P                      |  55  WAITING
-   Cyan     |===========================================C      |  86  WAITING
+   Blue     |============================B                     |  56  WAITING
+   Green    |================================G                 |  64  BLOCKED
+   Yellow   |=====================Y                            |  42  BLOCKED
+   Purple   |========================P                         |  48  WAITING
+   Cyan     |===============================C                  |  62  WAITING
 
 Scheduler: turn of Cyan (quantum = 2 steps)
-   Cyan had a breakdown, it will lose the next turn
+   Cyan entered a boost zone
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |==========================B                       |  52  WAITING
-   Green    |======================================G           |  76  WAITING
-   Yellow   |==================Y                               |  37  WAITING
-   Purple   |===========================P                      |  55  WAITING
-   Cyan     |===============================================C  |  94  BLOCKED
+   Blue     |============================B                     |  56  WAITING
+   Green    |================================G                 |  64  BLOCKED
+   Yellow   |=====================Y                            |  42  BLOCKED
+   Purple   |========================P                         |  48  WAITING
+   Cyan     |====================================C             |  72  WAITING
 
 ================== Cycle 14 ==================
 Scheduler: Red already finished, skip it
@@ -892,205 +892,423 @@ Scheduler: turn of Blue (quantum = 2 steps)
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=============================B                    |  58  WAITING
-   Green    |======================================G           |  76  WAITING
-   Yellow   |==================Y                               |  37  WAITING
-   Purple   |===========================P                      |  55  WAITING
-   Cyan     |===============================================C  |  94  BLOCKED
+   Blue     |===============================B                  |  62  WAITING
+   Green    |================================G                 |  64  BLOCKED
+   Yellow   |=====================Y                            |  42  BLOCKED
+   Purple   |========================P                         |  48  WAITING
+   Cyan     |====================================C             |  72  WAITING
 
 Scheduler: turn of Green (quantum = 2 steps)
+   Green is broken and loses this turn
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=============================B                    |  58  WAITING
-   Green    |===========================================G      |  86  WAITING
-   Yellow   |==================Y                               |  37  WAITING
-   Purple   |===========================P                      |  55  WAITING
-   Cyan     |===============================================C  |  94  BLOCKED
+   Blue     |===============================B                  |  62  WAITING
+   Green    |================================G                 |  64  WAITING
+   Yellow   |=====================Y                            |  42  BLOCKED
+   Purple   |========================P                         |  48  WAITING
+   Cyan     |====================================C             |  72  WAITING
 
 Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow is broken and loses this turn
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=============================B                    |  58  WAITING
-   Green    |===========================================G      |  86  WAITING
-   Yellow   |=====================Y                            |  43  WAITING
-   Purple   |===========================P                      |  55  WAITING
-   Cyan     |===============================================C  |  94  BLOCKED
+   Blue     |===============================B                  |  62  WAITING
+   Green    |================================G                 |  64  WAITING
+   Yellow   |=====================Y                            |  42  WAITING
+   Purple   |========================P                         |  48  WAITING
+   Cyan     |====================================C             |  72  WAITING
 
 Scheduler: turn of Purple (quantum = 2 steps)
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=============================B                    |  58  WAITING
-   Green    |===========================================G      |  86  WAITING
-   Yellow   |=====================Y                            |  43  WAITING
-   Purple   |==============================P                   |  61  WAITING
-   Cyan     |===============================================C  |  94  BLOCKED
+   Blue     |===============================B                  |  62  WAITING
+   Green    |================================G                 |  64  WAITING
+   Yellow   |=====================Y                            |  42  WAITING
+   Purple   |===========================P                      |  54  WAITING
+   Cyan     |====================================C             |  72  WAITING
 
 Scheduler: turn of Cyan (quantum = 2 steps)
-   Cyan is broken and loses this turn
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=============================B                    |  58  WAITING
-   Green    |===========================================G      |  86  WAITING
-   Yellow   |=====================Y                            |  43  WAITING
-   Purple   |==============================P                   |  61  WAITING
-   Cyan     |===============================================C  |  94  WAITING
+   Blue     |===============================B                  |  62  WAITING
+   Green    |================================G                 |  64  WAITING
+   Yellow   |=====================Y                            |  42  WAITING
+   Purple   |===========================P                      |  54  WAITING
+   Cyan     |==========================================C       |  84  WAITING
 
 ================== Cycle 15 ==================
 Scheduler: Red already finished, skip it
 Scheduler: turn of Blue (quantum = 2 steps)
+   Blue hit an obstacle and slowed down
+   Blue entered a boost zone
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |================================B                 |  64  WAITING
-   Green    |===========================================G      |  86  WAITING
-   Yellow   |=====================Y                            |  43  WAITING
-   Purple   |==============================P                   |  61  WAITING
-   Cyan     |===============================================C  |  94  WAITING
+   Blue     |=================================B                |  66  WAITING
+   Green    |================================G                 |  64  WAITING
+   Yellow   |=====================Y                            |  42  WAITING
+   Purple   |===========================P                      |  54  WAITING
+   Cyan     |==========================================C       |  84  WAITING
 
 Scheduler: turn of Green (quantum = 2 steps)
+   Green entered a boost zone
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |================================B                 |  64  WAITING
-   Green    |===============================================G  |  94  WAITING
-   Yellow   |=====================Y                            |  43  WAITING
-   Purple   |==============================P                   |  61  WAITING
-   Cyan     |===============================================C  |  94  WAITING
+   Blue     |=================================B                |  66  WAITING
+   Green    |=====================================G            |  74  WAITING
+   Yellow   |=====================Y                            |  42  WAITING
+   Purple   |===========================P                      |  54  WAITING
+   Cyan     |==========================================C       |  84  WAITING
 
 Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow hit an obstacle and slowed down
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |================================B                 |  64  WAITING
-   Green    |===============================================G  |  94  WAITING
+   Blue     |=================================B                |  66  WAITING
+   Green    |=====================================G            |  74  WAITING
    Yellow   |=======================Y                          |  46  WAITING
-   Purple   |==============================P                   |  61  WAITING
-   Cyan     |===============================================C  |  94  WAITING
+   Purple   |===========================P                      |  54  WAITING
+   Cyan     |==========================================C       |  84  WAITING
 
 Scheduler: turn of Purple (quantum = 2 steps)
-
-   [Weather] the weather changed to FOG
-
-   Purple entered a boost zone
-   Weather: FOG   (+ is a boost zone)
+   Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |================================B                 |  64  WAITING
-   Green    |===============================================G  |  94  WAITING
+   Blue     |=================================B                |  66  WAITING
+   Green    |=====================================G            |  74  WAITING
    Yellow   |=======================Y                          |  46  WAITING
-   Purple   |================================P                 |  65  WAITING
-   Cyan     |===============================================C  |  94  WAITING
+   Purple   |==============================P                   |  60  WAITING
+   Cyan     |==========================================C       |  84  WAITING
 
 Scheduler: turn of Cyan (quantum = 2 steps)
-   Cyan knows the weather is now FOG
-   Weather: FOG   (+ is a boost zone)
+   Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |================================B                 |  64  WAITING
-   Green    |===============================================G  |  94  WAITING
+   Blue     |=================================B                |  66  WAITING
+   Green    |=====================================G            |  74  WAITING
    Yellow   |=======================Y                          |  46  WAITING
-   Purple   |================================P                 |  65  WAITING
-   Cyan     |=================================================C|  98  WAITING
+   Purple   |==============================P                   |  60  WAITING
+   Cyan     |==============================================C   |  92  WAITING
 
 ================== Cycle 16 ==================
 Scheduler: Red already finished, skip it
 Scheduler: turn of Blue (quantum = 2 steps)
-   Blue knows the weather is now FOG
    Blue hit an obstacle and slowed down
-   Blue entered a boost zone
-   Blue hit an obstacle and slowed down
-   Weather: FOG   (+ is a boost zone)
+   Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=================================B                |  66  WAITING
-   Green    |===============================================G  |  94  WAITING
+   Blue     |====================================B             |  73  WAITING
+   Green    |=====================================G            |  74  WAITING
    Yellow   |=======================Y                          |  46  WAITING
-   Purple   |================================P                 |  65  WAITING
-   Cyan     |=================================================C|  98  WAITING
+   Purple   |==============================P                   |  60  WAITING
+   Cyan     |==============================================C   |  92  WAITING
 
 Scheduler: turn of Green (quantum = 2 steps)
-   Green knows the weather is now FOG
-   Weather: FOG   (+ is a boost zone)
+   Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=================================B                |  66  WAITING
-   Green    |=================================================G|  98  WAITING
+   Blue     |====================================B             |  73  WAITING
+   Green    |===========================================G      |  86  WAITING
    Yellow   |=======================Y                          |  46  WAITING
-   Purple   |================================P                 |  65  WAITING
-   Cyan     |=================================================C|  98  WAITING
+   Purple   |==============================P                   |  60  WAITING
+   Cyan     |==============================================C   |  92  WAITING
 
 Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow knows the weather is now FOG
-   Yellow hit an obstacle and slowed down
-   Weather: FOG   (+ is a boost zone)
+   Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=================================B                |  66  WAITING
-   Green    |=================================================G|  98  WAITING
-   Yellow   |========================Y                         |  48  WAITING
-   Purple   |================================P                 |  65  WAITING
-   Cyan     |=================================================C|  98  WAITING
+   Blue     |====================================B             |  73  WAITING
+   Green    |===========================================G      |  86  WAITING
+   Yellow   |=========================Y                        |  50  WAITING
+   Purple   |==============================P                   |  60  WAITING
+   Cyan     |==============================================C   |  92  WAITING
 
 Scheduler: turn of Purple (quantum = 2 steps)
-   Purple knows the weather is now FOG
-   Weather: FOG   (+ is a boost zone)
+   Purple entered a boost zone
+   Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=================================B                |  66  WAITING
-   Green    |=================================================G|  98  WAITING
-   Yellow   |========================Y                         |  48  WAITING
-   Purple   |===================================P              |  71  WAITING
-   Cyan     |=================================================C|  98  WAITING
+   Blue     |====================================B             |  73  WAITING
+   Green    |===========================================G      |  86  WAITING
+   Yellow   |=========================Y                        |  50  WAITING
+   Purple   |=================================P                |  66  WAITING
+   Cyan     |==============================================C   |  92  WAITING
 
 Scheduler: turn of Cyan (quantum = 2 steps)
+   Cyan had a breakdown, it will lose the next turn
    Cyan finished in place 2
-   Weather: FOG   (+ is a boost zone)
+   Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=================================B                |  66  WAITING
-   Green    |=================================================G|  98  WAITING
-   Yellow   |========================Y                         |  48  WAITING
-   Purple   |===================================P              |  71  WAITING
+   Blue     |====================================B             |  73  WAITING
+   Green    |===========================================G      |  86  WAITING
+   Yellow   |=========================Y                        |  50  WAITING
+   Purple   |=================================P                |  66  WAITING
    Cyan     |=================================================C| 100  FINISHED
 
 ================== Cycle 17 ==================
 Scheduler: Red already finished, skip it
 Scheduler: turn of Blue (quantum = 2 steps)
-   Blue got a short boost
-   Weather: FOG   (+ is a boost zone)
+   Blue hit an obstacle and slowed down
+   Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |====================================B             |  72  WAITING
-   Green    |=================================================G|  98  WAITING
-   Yellow   |========================Y                         |  48  WAITING
-   Purple   |===================================P              |  71  WAITING
+   Blue     |=======================================B          |  79  WAITING
+   Green    |===========================================G      |  86  WAITING
+   Yellow   |=========================Y                        |  50  WAITING
+   Purple   |=================================P                |  66  WAITING
    Cyan     |=================================================C| 100  FINISHED
 
 Scheduler: turn of Green (quantum = 2 steps)
-   Green hit an obstacle and slowed down
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=======================================B          |  79  WAITING
+   Green    |===============================================G  |  94  WAITING
+   Yellow   |=========================Y                        |  50  WAITING
+   Purple   |=================================P                |  66  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=======================================B          |  79  WAITING
+   Green    |===============================================G  |  94  WAITING
+   Yellow   |===========================Y                      |  54  WAITING
+   Purple   |=================================P                |  66  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=======================================B          |  79  WAITING
+   Green    |===============================================G  |  94  WAITING
+   Yellow   |===========================Y                      |  54  WAITING
+   Purple   |======================================P           |  76  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Cyan already finished, skip it
+================== Cycle 18 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 2 steps)
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==========================================B       |  85  WAITING
+   Green    |===============================================G  |  94  WAITING
+   Yellow   |===========================Y                      |  54  WAITING
+   Purple   |======================================P           |  76  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Green (quantum = 2 steps)
    Green finished in place 3
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==========================================B       |  85  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |===========================Y                      |  54  WAITING
+   Purple   |======================================P           |  76  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Yellow (quantum = 2 steps)
+
+   [Weather] the weather changed to FOG
+
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |====================================B             |  72  WAITING
+   Blue     |==========================================B       |  85  WAITING
    Green    |=================================================G| 100  FINISHED
-   Yellow   |========================Y                         |  48  WAITING
-   Purple   |===================================P              |  71  WAITING
+   Yellow   |=============================Y                    |  58  WAITING
+   Purple   |======================================P           |  76  WAITING
    Cyan     |=================================================C| 100  FINISHED
 
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple knows the weather is now FOG
+   Purple hit an obstacle and slowed down
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==========================================B       |  85  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |=============================Y                    |  58  WAITING
+   Purple   |=======================================P          |  78  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Cyan already finished, skip it
+================== Cycle 19 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 2 steps)
+   Blue knows the weather is now FOG
+   Blue hit an obstacle and slowed down
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |===========================================B      |  87  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |=============================Y                    |  58  WAITING
+   Purple   |=======================================P          |  78  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow knows the weather is now FOG
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |===========================================B      |  87  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |==============================Y                   |  60  WAITING
+   Purple   |=======================================P          |  78  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |===========================================B      |  87  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |==============================Y                   |  60  WAITING
+   Purple   |========================================P         |  80  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Cyan already finished, skip it
+================== Cycle 20 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |============================================B     |  89  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |==============================Y                   |  60  WAITING
+   Purple   |========================================P         |  80  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow got a short boost
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |============================================B     |  89  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |================================Y                 |  64  WAITING
+   Purple   |========================================P         |  80  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |============================================B     |  89  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |================================Y                 |  64  WAITING
+   Purple   |=========================================P        |  82  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Cyan already finished, skip it
+================== Cycle 21 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 2 steps)
+   Blue hit an obstacle and slowed down
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=============================================B    |  91  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |================================Y                 |  64  WAITING
+   Purple   |=========================================P        |  82  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow got a short boost
+   Yellow entered a boost zone
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=============================================B    |  91  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |==================================Y               |  68  WAITING
+   Purple   |=========================================P        |  82  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=============================================B    |  91  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |==================================Y               |  68  WAITING
+   Purple   |==========================================P       |  84  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Cyan already finished, skip it
+================== Cycle 22 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==============================================B   |  93  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |==================================Y               |  68  WAITING
+   Purple   |==========================================P       |  84  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Green already finished, skip it
 Scheduler: turn of Yellow (quantum = 2 steps)
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |====================================B             |  72  WAITING
+   Blue     |==============================================B   |  93  WAITING
    Green    |=================================================G| 100  FINISHED
-   Yellow   |=========================Y                        |  50  WAITING
-   Purple   |===================================P              |  71  WAITING
+   Yellow   |====================================Y             |  72  WAITING
+   Purple   |==========================================P       |  84  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |==============================================B   |  93  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |====================================Y             |  72  WAITING
+   Purple   |===========================================P      |  86  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Cyan already finished, skip it
+================== Cycle 23 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 2 steps)
+   Blue hit an obstacle and slowed down
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |===============================================B  |  95  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |====================================Y             |  72  WAITING
+   Purple   |===========================================P      |  86  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |===============================================B  |  95  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |=====================================Y            |  74  WAITING
+   Purple   |===========================================P      |  86  WAITING
    Cyan     |=================================================C| 100  FINISHED
 
 Scheduler: turn of Purple (quantum = 2 steps)
@@ -1098,256 +1316,159 @@ Scheduler: turn of Purple (quantum = 2 steps)
    Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |====================================B             |  72  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |=========================Y                        |  50  WAITING
-   Purple   |====================================P             |  73  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Cyan already finished, skip it
-================== Cycle 18 ==================
-Scheduler: Red already finished, skip it
-Scheduler: turn of Blue (quantum = 2 steps)
-
-   [Weather] the weather changed to CLEAR
-
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |=====================================B            |  74  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |=========================Y                        |  50  WAITING
-   Purple   |====================================P             |  73  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Green already finished, skip it
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow knows the weather is now CLEAR
-   Yellow had a breakdown, it will lose the next turn
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |=====================================B            |  74  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |===========================Y                      |  54  BLOCKED
-   Purple   |====================================P             |  73  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Purple knows the weather is now CLEAR
-   Purple got a short boost
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |=====================================B            |  74  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |===========================Y                      |  54  BLOCKED
-   Purple   |=========================================P        |  83  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Cyan already finished, skip it
-================== Cycle 19 ==================
-Scheduler: Red already finished, skip it
-Scheduler: turn of Blue (quantum = 2 steps)
-   Blue knows the weather is now CLEAR
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |========================================B         |  80  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |===========================Y                      |  54  BLOCKED
-   Purple   |=========================================P        |  83  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Green already finished, skip it
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow is broken and loses this turn
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |========================================B         |  80  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |===========================Y                      |  54  WAITING
-   Purple   |=========================================P        |  83  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |========================================B         |  80  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |===========================Y                      |  54  WAITING
-   Purple   |============================================P     |  89  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Cyan already finished, skip it
-================== Cycle 20 ==================
-Scheduler: Red already finished, skip it
-Scheduler: turn of Blue (quantum = 2 steps)
-   Blue hit an obstacle and slowed down
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |==========================================B       |  84  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |===========================Y                      |  54  WAITING
-   Purple   |============================================P     |  89  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Green already finished, skip it
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |==========================================B       |  84  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |=============================Y                    |  58  WAITING
-   Purple   |============================================P     |  89  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |==========================================B       |  84  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |=============================Y                    |  58  WAITING
-   Purple   |===============================================P  |  95  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Cyan already finished, skip it
-================== Cycle 21 ==================
-Scheduler: Red already finished, skip it
-Scheduler: turn of Blue (quantum = 2 steps)
-   Blue had a breakdown, it will lose the next turn
-   Blue hit an obstacle and slowed down
-   Blue hit an obstacle and slowed down
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |===========================================B      |  86  BLOCKED
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |=============================Y                    |  58  WAITING
-   Purple   |===============================================P  |  95  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Green already finished, skip it
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |===========================================B      |  86  BLOCKED
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |===============================Y                  |  62  WAITING
-   Purple   |===============================================P  |  95  WAITING
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: turn of Purple (quantum = 2 steps)
-   Purple finished in place 4
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |===========================================B      |  86  BLOCKED
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |===============================Y                  |  62  WAITING
-   Purple   |=================================================P| 100  FINISHED
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Cyan already finished, skip it
-================== Cycle 22 ==================
-Scheduler: Red already finished, skip it
-Scheduler: turn of Blue (quantum = 2 steps)
-   Blue is broken and loses this turn
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |===========================================B      |  86  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |===============================Y                  |  62  WAITING
-   Purple   |=================================================P| 100  FINISHED
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Green already finished, skip it
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Yellow entered a boost zone
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |===========================================B      |  86  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |=================================Y                |  66  WAITING
-   Purple   |=================================================P| 100  FINISHED
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Purple already finished, skip it
-Scheduler: Cyan already finished, skip it
-================== Cycle 23 ==================
-Scheduler: Red already finished, skip it
-Scheduler: turn of Blue (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |==============================================B   |  92  WAITING
-   Green    |=================================================G| 100  FINISHED
-   Yellow   |=================================Y                |  66  WAITING
-   Purple   |=================================================P| 100  FINISHED
-   Cyan     |=================================================C| 100  FINISHED
-
-Scheduler: Green already finished, skip it
-Scheduler: turn of Yellow (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
-            |...............+++++.............+++++............| FINISH
-   Red      |=================================================R| 100  FINISHED
-   Blue     |==============================================B   |  92  WAITING
+   Blue     |===============================================B  |  95  WAITING
    Green    |=================================================G| 100  FINISHED
    Yellow   |=====================================Y            |  74  WAITING
-   Purple   |=================================================P| 100  FINISHED
+   Purple   |============================================P     |  88  WAITING
    Cyan     |=================================================C| 100  FINISHED
 
-Scheduler: Purple already finished, skip it
 Scheduler: Cyan already finished, skip it
 ================== Cycle 24 ==================
 Scheduler: Red already finished, skip it
 Scheduler: turn of Blue (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
+   Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=================================================B|  98  WAITING
+   Blue     |================================================B |  97  WAITING
    Green    |=================================================G| 100  FINISHED
    Yellow   |=====================================Y            |  74  WAITING
-   Purple   |=================================================P| 100  FINISHED
+   Purple   |============================================P     |  88  WAITING
    Cyan     |=================================================C| 100  FINISHED
 
 Scheduler: Green already finished, skip it
 Scheduler: turn of Yellow (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
+   Weather: FOG   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
-   Blue     |=================================================B|  98  WAITING
+   Blue     |================================================B |  97  WAITING
    Green    |=================================================G| 100  FINISHED
-   Yellow   |========================================Y         |  80  WAITING
-   Purple   |=================================================P| 100  FINISHED
+   Yellow   |======================================Y           |  76  WAITING
+   Purple   |============================================P     |  88  WAITING
    Cyan     |=================================================C| 100  FINISHED
 
-Scheduler: Purple already finished, skip it
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple had a breakdown, it will lose the next turn
+   Weather: FOG   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |================================================B |  97  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |======================================Y           |  76  WAITING
+   Purple   |=============================================P    |  90  BLOCKED
+   Cyan     |=================================================C| 100  FINISHED
+
 Scheduler: Cyan already finished, skip it
 ================== Cycle 25 ==================
 Scheduler: Red already finished, skip it
 Scheduler: turn of Blue (quantum = 2 steps)
-   Blue finished in place 5
-   Weather: CLEAR   (+ is a boost zone)
+
+   [Weather] the weather changed to RAIN
+
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B|  99  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |======================================Y           |  76  WAITING
+   Purple   |=============================================P    |  90  BLOCKED
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow knows the weather is now RAIN
+   Yellow hit an obstacle and slowed down
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B|  99  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |=======================================Y          |  78  WAITING
+   Purple   |=============================================P    |  90  BLOCKED
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple knows the weather is now RAIN
+   Purple is broken and loses this turn
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B|  99  WAITING
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |=======================================Y          |  78  WAITING
+   Purple   |=============================================P    |  90  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Cyan already finished, skip it
+================== Cycle 26 ==================
+Scheduler: Red already finished, skip it
+Scheduler: turn of Blue (quantum = 2 steps)
+   Blue knows the weather is now RAIN
+   Blue had a breakdown, it will lose the next turn
+   Blue finished in place 4
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B| 100  FINISHED
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |=======================================Y          |  78  WAITING
+   Purple   |=============================================P    |  90  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Green already finished, skip it
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Weather: RAIN   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
    Blue     |=================================================B| 100  FINISHED
    Green    |=================================================G| 100  FINISHED
    Yellow   |========================================Y         |  80  WAITING
+   Purple   |=============================================P    |  90  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple got a short boost
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B| 100  FINISHED
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |========================================Y         |  80  WAITING
+   Purple   |=================================================P|  98  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Cyan already finished, skip it
+================== Cycle 27 ==================
+Scheduler: Red already finished, skip it
+Scheduler: Blue already finished, skip it
+Scheduler: Green already finished, skip it
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B| 100  FINISHED
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |=========================================Y        |  82  WAITING
+   Purple   |=================================================P|  98  WAITING
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: turn of Purple (quantum = 2 steps)
+   Purple finished in place 5
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B| 100  FINISHED
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |=========================================Y        |  82  WAITING
    Purple   |=================================================P| 100  FINISHED
    Cyan     |=================================================C| 100  FINISHED
 
+Scheduler: Cyan already finished, skip it
+================== Cycle 28 ==================
+Scheduler: Red already finished, skip it
+Scheduler: Blue already finished, skip it
 Scheduler: Green already finished, skip it
 Scheduler: turn of Yellow (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
+   Weather: RAIN   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
    Blue     |=================================================B| 100  FINISHED
@@ -1358,12 +1479,28 @@ Scheduler: turn of Yellow (quantum = 2 steps)
 
 Scheduler: Purple already finished, skip it
 Scheduler: Cyan already finished, skip it
-================== Cycle 26 ==================
+================== Cycle 29 ==================
 Scheduler: Red already finished, skip it
 Scheduler: Blue already finished, skip it
 Scheduler: Green already finished, skip it
 Scheduler: turn of Yellow (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B| 100  FINISHED
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |===========================================Y      |  86  WAITING
+   Purple   |=================================================P| 100  FINISHED
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Purple already finished, skip it
+Scheduler: Cyan already finished, skip it
+================== Cycle 30 ==================
+Scheduler: Red already finished, skip it
+Scheduler: Blue already finished, skip it
+Scheduler: Green already finished, skip it
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Weather: RAIN   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
    Blue     |=================================================B| 100  FINISHED
@@ -1374,12 +1511,29 @@ Scheduler: turn of Yellow (quantum = 2 steps)
 
 Scheduler: Purple already finished, skip it
 Scheduler: Cyan already finished, skip it
-================== Cycle 27 ==================
+================== Cycle 31 ==================
 Scheduler: Red already finished, skip it
 Scheduler: Blue already finished, skip it
 Scheduler: Green already finished, skip it
 Scheduler: turn of Yellow (quantum = 2 steps)
-   Weather: CLEAR   (+ is a boost zone)
+   Weather: RAIN   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B| 100  FINISHED
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |=============================================Y    |  90  WAITING
+   Purple   |=================================================P| 100  FINISHED
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Purple already finished, skip it
+Scheduler: Cyan already finished, skip it
+================== Cycle 32 ==================
+Scheduler: Red already finished, skip it
+Scheduler: Blue already finished, skip it
+Scheduler: Green already finished, skip it
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow hit an obstacle and slowed down
+   Weather: RAIN   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
    Blue     |=================================================B| 100  FINISHED
@@ -1390,23 +1544,43 @@ Scheduler: turn of Yellow (quantum = 2 steps)
 
 Scheduler: Purple already finished, skip it
 Scheduler: Cyan already finished, skip it
-================== Cycle 28 ==================
+================== Cycle 33 ==================
 Scheduler: Red already finished, skip it
 Scheduler: Blue already finished, skip it
 Scheduler: Green already finished, skip it
 Scheduler: turn of Yellow (quantum = 2 steps)
+
+   [Weather] the weather changed to CLEAR
+
    Weather: CLEAR   (+ is a boost zone)
             |...............+++++.............+++++............| FINISH
    Red      |=================================================R| 100  FINISHED
    Blue     |=================================================B| 100  FINISHED
    Green    |=================================================G| 100  FINISHED
-   Yellow   |================================================Y |  96  WAITING
+   Yellow   |===============================================Y  |  94  WAITING
    Purple   |=================================================P| 100  FINISHED
    Cyan     |=================================================C| 100  FINISHED
 
 Scheduler: Purple already finished, skip it
 Scheduler: Cyan already finished, skip it
-================== Cycle 29 ==================
+================== Cycle 34 ==================
+Scheduler: Red already finished, skip it
+Scheduler: Blue already finished, skip it
+Scheduler: Green already finished, skip it
+Scheduler: turn of Yellow (quantum = 2 steps)
+   Yellow knows the weather is now CLEAR
+   Weather: CLEAR   (+ is a boost zone)
+            |...............+++++.............+++++............| FINISH
+   Red      |=================================================R| 100  FINISHED
+   Blue     |=================================================B| 100  FINISHED
+   Green    |=================================================G| 100  FINISHED
+   Yellow   |=================================================Y|  98  WAITING
+   Purple   |=================================================P| 100  FINISHED
+   Cyan     |=================================================C| 100  FINISHED
+
+Scheduler: Purple already finished, skip it
+Scheduler: Cyan already finished, skip it
+================== Cycle 35 ==================
 Scheduler: Red already finished, skip it
 Scheduler: Blue already finished, skip it
 Scheduler: Green already finished, skip it
@@ -1421,7 +1595,7 @@ Scheduler: turn of Yellow (quantum = 2 steps)
    Purple   |=================================================P| 100  FINISHED
    Cyan     |=================================================C| 100  FINISHED
 
-All cars finished. Race over after 29 cycles
+All cars finished. Race over after 35 cycles
 Red thread joined
 Blue thread joined
 Green thread joined
@@ -1432,12 +1606,12 @@ Weather thread joined
 
 ================ Final Results ================
   Place   Car      Position   Turns
-  1       Red      100        13
+  1       Red      100        12
   2       Cyan     100        16
-  3       Green    100        17
-  4       Purple   100        21
-  5       Blue     100        25
-  6       Yellow   100        29
+  3       Green    100        18
+  4       Blue     100        26
+  5       Purple   100        27
+  6       Yellow   100        35
 ===============================================
 Moves outside the car's own turn: 0
 All threads joined and everything is cleaned up
