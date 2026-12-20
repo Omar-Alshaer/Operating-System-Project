@@ -103,6 +103,10 @@ int main(int argc, char *argv[]) {
             cycle++;
     }
 
+    // the race can end in the middle of a cycle, count that cycle too
+    if (next != 0)
+        cycle++;
+
     pthread_mutex_lock(&lock);
     race_over = 1;
     pthread_mutex_unlock(&lock);
