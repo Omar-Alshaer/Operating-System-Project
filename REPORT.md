@@ -20,8 +20,8 @@ This is an individual project, so there are no other team members.
 ## 2. How the Program Works
 
 When the program starts, the user enters the time quantum (1 to 10), the number
-of cars (3 to 6). They can also be given as arguments with a third number for the
-bonus (1 = on, 0 = off), for example `./race 3 4 1`.
+of cars (3 to 6) and if the bonus features are on or off. They can also be given
+as arguments, for example `./race 3 4 1`.
 
 The finish line is 100 units for all cars. All cars start at position 0 and
 every car has a base speed: Red 5, Blue 3, Green 4, Yellow 2, Purple 3 and
@@ -117,8 +117,7 @@ and then destroys the semaphores and the mutex.
 
 ## 6. Bonus Features
 
-The bonus features are always on when the user runs `./race`. With arguments they
-can be turned off with 0, I used this in the tests of the normal race. These are the features:
+All the bonus features work when bonus is 1:
 
 1. **Obstacles:** in every step there is a 10% chance the car hits an obstacle
    and its move is cut in half.
